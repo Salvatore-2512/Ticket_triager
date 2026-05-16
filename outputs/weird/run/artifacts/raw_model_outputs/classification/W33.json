@@ -1,0 +1,4 @@
+{
+  "prompt_hash": "e613faefcd0f3236345aa437a27c8bae6a46db060a60010b81dc84294ad0c0db",
+  "raw_output": "{\"category\": \"technical_issue\", \"urgency\": \"medium\", \"confidence\": 0.432, \"reasoning_summary\": \"Predicted technical_issue from evidence: spinning. Category score margin was 1.2; urgency is medium from no strong urgency escalation or deferral evidence. Confidence 0.432 reflects evidence strength and ambiguity.\", \"needs_human_review\": true}"
+}

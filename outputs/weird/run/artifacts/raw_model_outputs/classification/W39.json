@@ -1,0 +1,4 @@
+{
+  "prompt_hash": "495bc1177deca4f1c6d090909331859e7216b0bfc7491a24e782e4d33b2efcc0",
+  "raw_output": "{\"category\": \"technical_issue\", \"urgency\": \"medium\", \"confidence\": 0.809, \"reasoning_summary\": \"Predicted technical_issue from evidence: browser, mobile, buttons. Category score margin was 4.1; urgency is medium from no strong urgency escalation or deferral evidence. Confidence 0.809 reflects evidence strength and ambiguity.\", \"needs_human_review\": false}"
+}

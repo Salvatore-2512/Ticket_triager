@@ -1,0 +1,4 @@
+{
+  "prompt_hash": "c8d60c3c0efdcaf417512c587c45f2daf1a35163dcb6517e766b95f29166f90a",
+  "raw_output": "{\"category\": \"feature_request\", \"urgency\": \"low\", \"confidence\": 0.589, \"reasoning_summary\": \"Predicted feature_request from evidence: could. Category score margin was 2.0; urgency is low from could. Confidence 0.589 reflects evidence strength and ambiguity.\", \"needs_human_review\": true}"
+}

@@ -1,0 +1,91 @@
+{
+  "applied_feedback": [
+    {
+      "feedback_applied": false,
+      "feedback_reason": null,
+      "feedback_similarity": 0.0,
+      "feedback_source_ticket_id": null,
+      "ticket_id": "X1"
+    },
+    {
+      "feedback_applied": false,
+      "feedback_reason": null,
+      "feedback_similarity": 0.0,
+      "feedback_source_ticket_id": null,
+      "ticket_id": "X2"
+    },
+    {
+      "feedback_applied": false,
+      "feedback_reason": null,
+      "feedback_similarity": 0.0,
+      "feedback_source_ticket_id": null,
+      "ticket_id": "X3"
+    },
+    {
+      "feedback_applied": false,
+      "feedback_reason": null,
+      "feedback_similarity": 0.0,
+      "feedback_source_ticket_id": null,
+      "ticket_id": "X4"
+    },
+    {
+      "feedback_applied": false,
+      "feedback_reason": null,
+      "feedback_similarity": 0.0,
+      "feedback_source_ticket_id": null,
+      "ticket_id": "X5"
+    },
+    {
+      "feedback_applied": false,
+      "feedback_reason": null,
+      "feedback_similarity": 0.0,
+      "feedback_source_ticket_id": null,
+      "ticket_id": "X6"
+    },
+    {
+      "feedback_applied": false,
+      "feedback_reason": null,
+      "feedback_similarity": 0.0,
+      "feedback_source_ticket_id": null,
+      "ticket_id": "X7"
+    },
+    {
+      "feedback_applied": false,
+      "feedback_reason": null,
+      "feedback_similarity": 0.0,
+      "feedback_source_ticket_id": null,
+      "ticket_id": "X8"
+    },
+    {
+      "feedback_applied": false,
+      "feedback_reason": null,
+      "feedback_similarity": 0.0,
+      "feedback_source_ticket_id": null,
+      "ticket_id": "X9"
+    },
+    {
+      "feedback_applied": false,
+      "feedback_reason": null,
+      "feedback_similarity": 0.0,
+      "feedback_source_ticket_id": null,
+      "ticket_id": "X10"
+    },
+    {
+      "feedback_applied": false,
+      "feedback_reason": null,
+      "feedback_similarity": 0.0,
+      "feedback_source_ticket_id": null,
+      "ticket_id": "X11"
+    },
+    {
+      "feedback_applied": false,
+      "feedback_reason": null,
+      "feedback_similarity": 0.0,
+      "feedback_source_ticket_id": null,
+      "ticket_id": "X12"
+    }
+  ],
+  "classification_adjustments": 0,
+  "feedback_file": null,
+  "feedback_records_loaded": 0
+}

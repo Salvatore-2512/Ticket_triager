@@ -1,0 +1,4 @@
+{
+  "prompt_hash": "5addd4fb5a28501b074ff0da1aa8f60a99435b8c4097043c2ff5bea799c8e3df",
+  "raw_output": "{\"category\": \"verification\", \"urgency\": \"medium\", \"confidence\": 0.95, \"reasoning_summary\": \"Predicted verification from evidence: document, documents, verify. Category score margin was 9.7; urgency is medium from no strong urgency escalation or deferral evidence. Confidence 0.950 reflects evidence strength and ambiguity.\", \"needs_human_review\": false}"
+}

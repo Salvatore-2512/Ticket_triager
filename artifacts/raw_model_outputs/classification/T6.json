@@ -1,0 +1,4 @@
+{
+  "prompt_hash": "c7b0f0cbabe75e439a46efe8edcc463e5c1546c010c4dc1ae24d5643be5def86",
+  "raw_output": "{\"category\": \"feature_request\", \"urgency\": \"low\", \"confidence\": 0.956, \"reasoning_summary\": \"Predicted feature_request from evidence: would be great, dark mode, available. Category score margin was 6.1; urgency is low from would be great, dark mode. Confidence 0.956 reflects evidence strength and ambiguity.\", \"needs_human_review\": false}"
+}

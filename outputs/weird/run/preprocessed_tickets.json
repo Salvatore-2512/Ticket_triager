@@ -1,0 +1,352 @@
+[
+  {
+    "char_count": 123,
+    "cleaned_text": "The little door with my email on it keeps pretending I am a stranger. I changed the secret word twice and it still says no.",
+    "original_text": "The little door with my email on it keeps pretending I am a stranger. I changed the secret word twice and it still says no.",
+    "ticket_id": "W1",
+    "word_count": 25
+  },
+  {
+    "char_count": 103,
+    "cleaned_text": "Money left the platform on Monday, my bank is acting innocent, and the app is giving me no useful clue.",
+    "original_text": "Money left the platform on Monday, my bank is acting innocent, and the app is giving me no useful clue.",
+    "ticket_id": "W2",
+    "word_count": 20
+  },
+  {
+    "char_count": 113,
+    "cleaned_text": "The graph does a statue impression after I rotate my phone. Everything else loads, but the chart just sits there.",
+    "original_text": "The graph does a statue impression after I rotate my phone. Everything else loads, but the chart just sits there.",
+    "ticket_id": "W3",
+    "word_count": 20
+  },
+  {
+    "char_count": 119,
+    "cleaned_text": "My passport is from one country, my address is now another, and your form seems unsure who I am supposed to prove I am.",
+    "original_text": "My passport is from one country, my address is now another, and your form seems unsure who I am supposed to prove I am.",
+    "ticket_id": "W4",
+    "word_count": 24
+  },
+  {
+    "char_count": 92,
+    "cleaned_text": "I want the relationship with this account to end. No pause, no vacation mode, just finished.",
+    "original_text": "I want the relationship with this account to end. No pause, no vacation mode, just finished.",
+    "ticket_id": "W5",
+    "word_count": 16
+  },
+  {
+    "char_count": 103,
+    "cleaned_text": "Tiny wish: the reports page should remember my filters instead of making me rebuild them every morning.",
+    "original_text": "Tiny wish: the reports page should remember my filters instead of making me rebuild them every morning.",
+    "ticket_id": "W6",
+    "word_count": 17
+  },
+  {
+    "char_count": 82,
+    "cleaned_text": "The blue button on the page after the code screen blinks and then forgets I exist.",
+    "original_text": "The blue button on the page after the code screen blinks and then forgets I exist.",
+    "ticket_id": "W7",
+    "word_count": 16
+  },
+  {
+    "char_count": 93,
+    "cleaned_text": "Two identical numbers showed up on my card statement. I only meant to send one amount to you.",
+    "original_text": "Two identical numbers showed up on my card statement. I only meant to send one amount to you.",
+    "ticket_id": "W8",
+    "word_count": 18
+  },
+  {
+    "char_count": 92,
+    "cleaned_text": "Every time I open the trade history, the page coughs up a blank white panel until I refresh.",
+    "original_text": "Every time I open the trade history, the page coughs up a blank white panel until I refresh.",
+    "ticket_id": "W9",
+    "word_count": 18
+  },
+  {
+    "char_count": 98,
+    "cleaned_text": "I moved apartments and now the proof screen dislikes the address that every other company accepts.",
+    "original_text": "I moved apartments and now the proof screen dislikes the address that every other company accepts.",
+    "ticket_id": "W10",
+    "word_count": 16
+  },
+  {
+    "char_count": 98,
+    "cleaned_text": "Please make my profile disappear from active use. I am not asking for a password reset or a break.",
+    "original_text": "Please make my profile disappear from active use. I am not asking for a password reset or a break.",
+    "ticket_id": "W11",
+    "word_count": 19
+  },
+  {
+    "char_count": 71,
+    "cleaned_text": "Could the dashboard stop being bright enough to light a room at 2 a.m.?",
+    "original_text": "Could the dashboard stop being bright enough to light a room at 2 a.m.?",
+    "ticket_id": "W12",
+    "word_count": 14
+  },
+  {
+    "char_count": 101,
+    "cleaned_text": "I know the email is right because I am reading your emails, but the front door still says I am wrong.",
+    "original_text": "I know the email is right because I am reading your emails, but the front door still says I am wrong.",
+    "ticket_id": "W13",
+    "word_count": 21
+  },
+  {
+    "char_count": 115,
+    "cleaned_text": "My balance went down, the outside account did not go up, and now I am stuck between two screens blaming each other.",
+    "original_text": "My balance went down, the outside account did not go up, and now I am stuck between two screens blaming each other.",
+    "ticket_id": "W14",
+    "word_count": 22
+  },
+  {
+    "char_count": 93,
+    "cleaned_text": "On Safari the candles stretch sideways like noodles and then the whole view stops responding.",
+    "original_text": "On Safari the candles stretch sideways like noodles and then the whole view stops responding.",
+    "ticket_id": "W15",
+    "word_count": 15
+  },
+  {
+    "char_count": 106,
+    "cleaned_text": "The name on my utility bill has a middle initial and your identity step treats it like a different person.",
+    "original_text": "The name on my utility bill has a middle initial and your identity step treats it like a different person.",
+    "ticket_id": "W16",
+    "word_count": 20
+  },
+  {
+    "char_count": 91,
+    "cleaned_text": "I am done here. Please do whatever official thing turns this account into a former account.",
+    "original_text": "I am done here. Please do whatever official thing turns this account into a former account.",
+    "ticket_id": "W17",
+    "word_count": 16
+  },
+  {
+    "char_count": 82,
+    "cleaned_text": "It would save me time if alerts could be muted for weekends without deleting them.",
+    "original_text": "It would save me time if alerts could be muted for weekends without deleting them.",
+    "ticket_id": "W18",
+    "word_count": 15
+  },
+  {
+    "char_count": 102,
+    "cleaned_text": "The magic six digits arrive, I type them, and then I get sent back to the start like nothing happened.",
+    "original_text": "The magic six digits arrive, I type them, and then I get sent back to the start like nothing happened.",
+    "ticket_id": "W19",
+    "word_count": 20
+  },
+  {
+    "char_count": 101,
+    "cleaned_text": "A transfer says complete in one place and not even started in another. Which screen should I believe?",
+    "original_text": "A transfer says complete in one place and not even started in another. Which screen should I believe?",
+    "ticket_id": "W20",
+    "word_count": 18
+  },
+  {
+    "char_count": 65,
+    "cleaned_text": "The app gets seasick on my Android: scroll, freeze, jump, repeat.",
+    "original_text": "The app gets seasick on my Android: scroll, freeze, jump, repeat.",
+    "ticket_id": "W21",
+    "word_count": 11
+  },
+  {
+    "char_count": 108,
+    "cleaned_text": "Your document checker keeps rejecting a perfectly readable PDF and will not explain what part is unreadable.",
+    "original_text": "Your document checker keeps rejecting a perfectly readable PDF and will not explain what part is unreadable.",
+    "ticket_id": "W22",
+    "word_count": 17
+  },
+  {
+    "char_count": 92,
+    "cleaned_text": "Please close this chapter. I have no open complaint, I just do not want the account anymore.",
+    "original_text": "Please close this chapter. I have no open complaint, I just do not want the account anymore.",
+    "ticket_id": "W23",
+    "word_count": 17
+  },
+  {
+    "char_count": 84,
+    "cleaned_text": "A download button for monthly statements would prevent my current copy-paste ritual.",
+    "original_text": "A download button for monthly statements would prevent my current copy-paste ritual.",
+    "ticket_id": "W24",
+    "word_count": 12
+  },
+  {
+    "char_count": 79,
+    "cleaned_text": "I can enter the lobby, but the moment I pick my account it throws me out again.",
+    "original_text": "I can enter the lobby, but the moment I pick my account it throws me out again.",
+    "ticket_id": "W25",
+    "word_count": 17
+  },
+  {
+    "char_count": 90,
+    "cleaned_text": "The receipt exists, the coins are gone, but the place they were supposed to land is empty.",
+    "original_text": "The receipt exists, the coins are gone, but the place they were supposed to land is empty.",
+    "ticket_id": "W26",
+    "word_count": 17
+  },
+  {
+    "char_count": 110,
+    "cleaned_text": "Your chart is fine until I change timeframes three times, then the numbers overlap and the menu stops opening.",
+    "original_text": "Your chart is fine until I change timeframes three times, then the numbers overlap and the menu stops opening.",
+    "ticket_id": "W27",
+    "word_count": 19
+  },
+  {
+    "char_count": 112,
+    "cleaned_text": "My residency card expires next month. Should I upload it now or wait for the new one before the checks continue?",
+    "original_text": "My residency card expires next month. Should I upload it now or wait for the new one before the checks continue?",
+    "ticket_id": "W28",
+    "word_count": 21
+  },
+  {
+    "char_count": 95,
+    "cleaned_text": "I do not need troubleshooting. I need the account shut down and not reopened later by accident.",
+    "original_text": "I do not need troubleshooting. I need the account shut down and not reopened later by accident.",
+    "ticket_id": "W29",
+    "word_count": 17
+  },
+  {
+    "char_count": 89,
+    "cleaned_text": "Please let saved layouts travel between laptop and phone. Rebuilding them twice is silly.",
+    "original_text": "Please let saved layouts travel between laptop and phone. Rebuilding them twice is silly.",
+    "ticket_id": "W30",
+    "word_count": 14
+  },
+  {
+    "char_count": 105,
+    "cleaned_text": "The sign-in page likes my first attempt, hates the second screen, then emails me as if everything worked.",
+    "original_text": "The sign-in page likes my first attempt, hates the second screen, then emails me as if everything worked.",
+    "ticket_id": "W31",
+    "word_count": 18
+  },
+  {
+    "char_count": 98,
+    "cleaned_text": "My withdrawal is neither here nor there. The status is green, but my account outside is still not.",
+    "original_text": "My withdrawal is neither here nor there. The status is green, but my account outside is still not.",
+    "ticket_id": "W32",
+    "word_count": 18
+  },
+  {
+    "char_count": 89,
+    "cleaned_text": "The portfolio page works in the morning and becomes a spinning circle museum after lunch.",
+    "original_text": "The portfolio page works in the morning and becomes a spinning circle museum after lunch.",
+    "ticket_id": "W33",
+    "word_count": 15
+  },
+  {
+    "char_count": 90,
+    "cleaned_text": "I changed my legal surname and now the profile check seems to be comparing me with old me.",
+    "original_text": "I changed my legal surname and now the profile check seems to be comparing me with old me.",
+    "ticket_id": "W34",
+    "word_count": 18
+  },
+  {
+    "char_count": 114,
+    "cleaned_text": "I would like the final exit option, the one after which I should not receive platform emails except required ones.",
+    "original_text": "I would like the final exit option, the one after which I should not receive platform emails except required ones.",
+    "ticket_id": "W35",
+    "word_count": 20
+  },
+  {
+    "char_count": 87,
+    "cleaned_text": "Could watchlists have folders? My current list is one long drawer of unrelated symbols.",
+    "original_text": "Could watchlists have folders? My current list is one long drawer of unrelated symbols.",
+    "ticket_id": "W36",
+    "word_count": 14
+  },
+  {
+    "char_count": 81,
+    "cleaned_text": "The reset link behaves like a mayfly: born, clicked immediately, already expired.",
+    "original_text": "The reset link behaves like a mayfly: born, clicked immediately, already expired.",
+    "ticket_id": "W37",
+    "word_count": 12
+  },
+  {
+    "char_count": 105,
+    "cleaned_text": "I got a success message, then a failure email, for the same payout. That is not a comforting combination.",
+    "original_text": "I got a success message, then a failure email, for the same payout. That is not a comforting combination.",
+    "ticket_id": "W38",
+    "word_count": 19
+  },
+  {
+    "char_count": 77,
+    "cleaned_text": "Your mobile page forgets half the buttons when my browser font size is large.",
+    "original_text": "Your mobile page forgets half the buttons when my browser font size is large.",
+    "ticket_id": "W39",
+    "word_count": 14
+  },
+  {
+    "char_count": 118,
+    "cleaned_text": "My national ID photo is accepted, then rejected, then accepted again if I crop it differently. Which version is valid?",
+    "original_text": "My national ID photo is accepted, then rejected, then accepted again if I crop it differently. Which version is valid?",
+    "ticket_id": "W40",
+    "word_count": 20
+  },
+  {
+    "char_count": 69,
+    "cleaned_text": "I have emptied everything and want the account retired, not repaired.",
+    "original_text": "I have emptied everything and want the account retired, not repaired.",
+    "ticket_id": "W41",
+    "word_count": 11
+  },
+  {
+    "char_count": 70,
+    "cleaned_text": "A keyboard shortcut to jump between open charts would be very welcome.",
+    "original_text": "A keyboard shortcut to jump between open charts would be very welcome.",
+    "ticket_id": "W42",
+    "word_count": 12
+  },
+  {
+    "char_count": 103,
+    "cleaned_text": "The system recognizes my device until I actually try to enter, then suddenly it wants to meet me again.",
+    "original_text": "The system recognizes my device until I actually try to enter, then suddenly it wants to meet me again.",
+    "ticket_id": "W43",
+    "word_count": 19
+  },
+  {
+    "char_count": 73,
+    "cleaned_text": "My money has been in pending long enough to pay rent in another timeline.",
+    "original_text": "My money has been in pending long enough to pay rent in another timeline.",
+    "ticket_id": "W44",
+    "word_count": 14
+  },
+  {
+    "char_count": 90,
+    "cleaned_text": "The notification panel keeps opening behind the chart, which is impressive but not useful.",
+    "original_text": "The notification panel keeps opening behind the chart, which is impressive but not useful.",
+    "ticket_id": "W45",
+    "word_count": 14
+  },
+  {
+    "char_count": 92,
+    "cleaned_text": "The address proof asks for a recent date, but every acceptable document I have is quarterly.",
+    "original_text": "The address proof asks for a recent date, but every acceptable document I have is quarterly.",
+    "ticket_id": "W46",
+    "word_count": 16
+  },
+  {
+    "char_count": 91,
+    "cleaned_text": "Please remove the account from active existence. I am not asking for marketing preferences.",
+    "original_text": "Please remove the account from active existence. I am not asking for marketing preferences.",
+    "ticket_id": "W47",
+    "word_count": 14
+  },
+  {
+    "char_count": 81,
+    "cleaned_text": "I wish the app could show local time next to server time before I place an order.",
+    "original_text": "I wish the app could show local time next to server time before I place an order.",
+    "ticket_id": "W48",
+    "word_count": 17
+  },
+  {
+    "char_count": 98,
+    "cleaned_text": "I can see the account balance in emails, but the website insists the account is unavailable to me.",
+    "original_text": "I can see the account balance in emails, but the website insists the account is unavailable to me.",
+    "ticket_id": "W49",
+    "word_count": 18
+  },
+  {
+    "char_count": 95,
+    "cleaned_text": "The account is not broken, I just want to know whether there is a glossary for all these terms.",
+    "original_text": "The account is not broken, I just want to know whether there is a glossary for all these terms.",
+    "ticket_id": "W50",
+    "word_count": 19
+  }
+]

@@ -1,0 +1,4 @@
+{
+  "prompt_hash": "54b9f7448b021a17c88aa065b736ff6fd3fa9be2108fbf7f1cb68f33b7c28c25",
+  "raw_output": "{\"category\": \"verification\", \"urgency\": \"medium\", \"confidence\": 0.54, \"reasoning_summary\": \"Predicted verification from evidence: residency card. Category score margin was 1.1; urgency is medium from no strong urgency escalation or deferral evidence. Confidence 0.540 reflects evidence strength and ambiguity.\", \"needs_human_review\": true}"
+}

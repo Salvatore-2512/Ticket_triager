@@ -1,0 +1,4 @@
+{
+  "prompt_hash": "3b6b45dfa1fe63032b1a09c2b6877526965c21672aa807f9a6837dd3155590f0",
+  "raw_output": "{\"category\": \"other\", \"urgency\": \"medium\", \"confidence\": 0.52, \"reasoning_summary\": \"Predicted other because no supported category had strong evidence. Urgency is medium from no strong urgency escalation or deferral evidence. Confidence 0.520 is low because this is a fallback classification.\", \"needs_human_review\": true}"
+}

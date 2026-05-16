@@ -1,0 +1,502 @@
+[
+  {
+    "category_match": false,
+    "expected_category": "login_access",
+    "expected_urgency": "high",
+    "predicted_category": "other",
+    "predicted_urgency": "medium",
+    "route": "human_review",
+    "ticket_id": "W1",
+    "urgency_match": false
+  },
+  {
+    "category_match": true,
+    "expected_category": "billing",
+    "expected_urgency": "high",
+    "predicted_category": "billing",
+    "predicted_urgency": "medium",
+    "route": "human_review",
+    "ticket_id": "W2",
+    "urgency_match": false
+  },
+  {
+    "category_match": true,
+    "expected_category": "technical_issue",
+    "expected_urgency": "medium",
+    "predicted_category": "technical_issue",
+    "predicted_urgency": "medium",
+    "route": "human_review",
+    "ticket_id": "W3",
+    "urgency_match": true
+  },
+  {
+    "category_match": true,
+    "expected_category": "verification",
+    "expected_urgency": "medium",
+    "predicted_category": "verification",
+    "predicted_urgency": "medium",
+    "route": "auto_triage",
+    "ticket_id": "W4",
+    "urgency_match": true
+  },
+  {
+    "category_match": true,
+    "expected_category": "account_closure",
+    "expected_urgency": "medium",
+    "predicted_category": "account_closure",
+    "predicted_urgency": "medium",
+    "route": "human_review",
+    "ticket_id": "W5",
+    "urgency_match": true
+  },
+  {
+    "category_match": true,
+    "expected_category": "feature_request",
+    "expected_urgency": "low",
+    "predicted_category": "feature_request",
+    "predicted_urgency": "low",
+    "route": "auto_triage",
+    "ticket_id": "W6",
+    "urgency_match": true
+  },
+  {
+    "category_match": true,
+    "expected_category": "login_access",
+    "expected_urgency": "high",
+    "predicted_category": "login_access",
+    "predicted_urgency": "medium",
+    "route": "human_review",
+    "ticket_id": "W7",
+    "urgency_match": false
+  },
+  {
+    "category_match": true,
+    "expected_category": "billing",
+    "expected_urgency": "high",
+    "predicted_category": "billing",
+    "predicted_urgency": "medium",
+    "route": "human_review",
+    "ticket_id": "W8",
+    "urgency_match": false
+  },
+  {
+    "category_match": true,
+    "expected_category": "technical_issue",
+    "expected_urgency": "medium",
+    "predicted_category": "technical_issue",
+    "predicted_urgency": "medium",
+    "route": "human_review",
+    "ticket_id": "W9",
+    "urgency_match": true
+  },
+  {
+    "category_match": true,
+    "expected_category": "verification",
+    "expected_urgency": "medium",
+    "predicted_category": "verification",
+    "predicted_urgency": "medium",
+    "route": "human_review",
+    "ticket_id": "W10",
+    "urgency_match": true
+  },
+  {
+    "category_match": false,
+    "expected_category": "account_closure",
+    "expected_urgency": "medium",
+    "predicted_category": "login_access",
+    "predicted_urgency": "medium",
+    "route": "auto_triage",
+    "ticket_id": "W11",
+    "urgency_match": true
+  },
+  {
+    "category_match": true,
+    "expected_category": "feature_request",
+    "expected_urgency": "low",
+    "predicted_category": "feature_request",
+    "predicted_urgency": "low",
+    "route": "human_review",
+    "ticket_id": "W12",
+    "urgency_match": true
+  },
+  {
+    "category_match": false,
+    "expected_category": "login_access",
+    "expected_urgency": "high",
+    "predicted_category": "other",
+    "predicted_urgency": "medium",
+    "route": "human_review",
+    "ticket_id": "W13",
+    "urgency_match": false
+  },
+  {
+    "category_match": true,
+    "expected_category": "billing",
+    "expected_urgency": "high",
+    "predicted_category": "billing",
+    "predicted_urgency": "medium",
+    "route": "human_review",
+    "ticket_id": "W14",
+    "urgency_match": false
+  },
+  {
+    "category_match": true,
+    "expected_category": "technical_issue",
+    "expected_urgency": "medium",
+    "predicted_category": "technical_issue",
+    "predicted_urgency": "medium",
+    "route": "auto_triage",
+    "ticket_id": "W15",
+    "urgency_match": true
+  },
+  {
+    "category_match": true,
+    "expected_category": "verification",
+    "expected_urgency": "medium",
+    "predicted_category": "verification",
+    "predicted_urgency": "medium",
+    "route": "auto_triage",
+    "ticket_id": "W16",
+    "urgency_match": true
+  },
+  {
+    "category_match": true,
+    "expected_category": "account_closure",
+    "expected_urgency": "medium",
+    "predicted_category": "account_closure",
+    "predicted_urgency": "medium",
+    "route": "auto_triage",
+    "ticket_id": "W17",
+    "urgency_match": true
+  },
+  {
+    "category_match": true,
+    "expected_category": "feature_request",
+    "expected_urgency": "low",
+    "predicted_category": "feature_request",
+    "predicted_urgency": "low",
+    "route": "human_review",
+    "ticket_id": "W18",
+    "urgency_match": true
+  },
+  {
+    "category_match": false,
+    "expected_category": "login_access",
+    "expected_urgency": "high",
+    "predicted_category": "other",
+    "predicted_urgency": "medium",
+    "route": "human_review",
+    "ticket_id": "W19",
+    "urgency_match": false
+  },
+  {
+    "category_match": true,
+    "expected_category": "billing",
+    "expected_urgency": "high",
+    "predicted_category": "billing",
+    "predicted_urgency": "medium",
+    "route": "human_review",
+    "ticket_id": "W20",
+    "urgency_match": false
+  },
+  {
+    "category_match": true,
+    "expected_category": "technical_issue",
+    "expected_urgency": "medium",
+    "predicted_category": "technical_issue",
+    "predicted_urgency": "medium",
+    "route": "auto_triage",
+    "ticket_id": "W21",
+    "urgency_match": true
+  },
+  {
+    "category_match": true,
+    "expected_category": "verification",
+    "expected_urgency": "medium",
+    "predicted_category": "verification",
+    "predicted_urgency": "medium",
+    "route": "human_review",
+    "ticket_id": "W22",
+    "urgency_match": true
+  },
+  {
+    "category_match": true,
+    "expected_category": "account_closure",
+    "expected_urgency": "medium",
+    "predicted_category": "account_closure",
+    "predicted_urgency": "medium",
+    "route": "auto_triage",
+    "ticket_id": "W23",
+    "urgency_match": true
+  },
+  {
+    "category_match": true,
+    "expected_category": "feature_request",
+    "expected_urgency": "low",
+    "predicted_category": "feature_request",
+    "predicted_urgency": "low",
+    "route": "human_review",
+    "ticket_id": "W24",
+    "urgency_match": true
+  },
+  {
+    "category_match": false,
+    "expected_category": "login_access",
+    "expected_urgency": "high",
+    "predicted_category": "other",
+    "predicted_urgency": "medium",
+    "route": "human_review",
+    "ticket_id": "W25",
+    "urgency_match": false
+  },
+  {
+    "category_match": false,
+    "expected_category": "billing",
+    "expected_urgency": "high",
+    "predicted_category": "other",
+    "predicted_urgency": "medium",
+    "route": "human_review",
+    "ticket_id": "W26",
+    "urgency_match": false
+  },
+  {
+    "category_match": true,
+    "expected_category": "technical_issue",
+    "expected_urgency": "medium",
+    "predicted_category": "technical_issue",
+    "predicted_urgency": "medium",
+    "route": "auto_triage",
+    "ticket_id": "W27",
+    "urgency_match": true
+  },
+  {
+    "category_match": true,
+    "expected_category": "verification",
+    "expected_urgency": "medium",
+    "predicted_category": "verification",
+    "predicted_urgency": "medium",
+    "route": "human_review",
+    "ticket_id": "W28",
+    "urgency_match": true
+  },
+  {
+    "category_match": true,
+    "expected_category": "account_closure",
+    "expected_urgency": "medium",
+    "predicted_category": "account_closure",
+    "predicted_urgency": "medium",
+    "route": "auto_triage",
+    "ticket_id": "W29",
+    "urgency_match": true
+  },
+  {
+    "category_match": true,
+    "expected_category": "feature_request",
+    "expected_urgency": "low",
+    "predicted_category": "feature_request",
+    "predicted_urgency": "low",
+    "route": "auto_triage",
+    "ticket_id": "W30",
+    "urgency_match": true
+  },
+  {
+    "category_match": true,
+    "expected_category": "login_access",
+    "expected_urgency": "high",
+    "predicted_category": "login_access",
+    "predicted_urgency": "medium",
+    "route": "auto_triage",
+    "ticket_id": "W31",
+    "urgency_match": false
+  },
+  {
+    "category_match": true,
+    "expected_category": "billing",
+    "expected_urgency": "high",
+    "predicted_category": "billing",
+    "predicted_urgency": "high",
+    "route": "auto_triage",
+    "ticket_id": "W32",
+    "urgency_match": true
+  },
+  {
+    "category_match": true,
+    "expected_category": "technical_issue",
+    "expected_urgency": "medium",
+    "predicted_category": "technical_issue",
+    "predicted_urgency": "medium",
+    "route": "human_review",
+    "ticket_id": "W33",
+    "urgency_match": true
+  },
+  {
+    "category_match": false,
+    "expected_category": "verification",
+    "expected_urgency": "medium",
+    "predicted_category": "other",
+    "predicted_urgency": "medium",
+    "route": "human_review",
+    "ticket_id": "W34",
+    "urgency_match": true
+  },
+  {
+    "category_match": true,
+    "expected_category": "account_closure",
+    "expected_urgency": "medium",
+    "predicted_category": "account_closure",
+    "predicted_urgency": "medium",
+    "route": "human_review",
+    "ticket_id": "W35",
+    "urgency_match": true
+  },
+  {
+    "category_match": true,
+    "expected_category": "feature_request",
+    "expected_urgency": "low",
+    "predicted_category": "feature_request",
+    "predicted_urgency": "low",
+    "route": "auto_triage",
+    "ticket_id": "W36",
+    "urgency_match": true
+  },
+  {
+    "category_match": true,
+    "expected_category": "login_access",
+    "expected_urgency": "high",
+    "predicted_category": "login_access",
+    "predicted_urgency": "medium",
+    "route": "auto_triage",
+    "ticket_id": "W37",
+    "urgency_match": false
+  },
+  {
+    "category_match": true,
+    "expected_category": "billing",
+    "expected_urgency": "high",
+    "predicted_category": "billing",
+    "predicted_urgency": "high",
+    "route": "auto_triage",
+    "ticket_id": "W38",
+    "urgency_match": true
+  },
+  {
+    "category_match": true,
+    "expected_category": "technical_issue",
+    "expected_urgency": "medium",
+    "predicted_category": "technical_issue",
+    "predicted_urgency": "medium",
+    "route": "auto_triage",
+    "ticket_id": "W39",
+    "urgency_match": true
+  },
+  {
+    "category_match": true,
+    "expected_category": "verification",
+    "expected_urgency": "medium",
+    "predicted_category": "verification",
+    "predicted_urgency": "medium",
+    "route": "human_review",
+    "ticket_id": "W40",
+    "urgency_match": true
+  },
+  {
+    "category_match": true,
+    "expected_category": "account_closure",
+    "expected_urgency": "medium",
+    "predicted_category": "account_closure",
+    "predicted_urgency": "medium",
+    "route": "human_review",
+    "ticket_id": "W41",
+    "urgency_match": true
+  },
+  {
+    "category_match": false,
+    "expected_category": "feature_request",
+    "expected_urgency": "low",
+    "predicted_category": "technical_issue",
+    "predicted_urgency": "low",
+    "route": "human_review",
+    "ticket_id": "W42",
+    "urgency_match": true
+  },
+  {
+    "category_match": false,
+    "expected_category": "login_access",
+    "expected_urgency": "high",
+    "predicted_category": "other",
+    "predicted_urgency": "medium",
+    "route": "human_review",
+    "ticket_id": "W43",
+    "urgency_match": false
+  },
+  {
+    "category_match": true,
+    "expected_category": "billing",
+    "expected_urgency": "high",
+    "predicted_category": "billing",
+    "predicted_urgency": "high",
+    "route": "auto_triage",
+    "ticket_id": "W44",
+    "urgency_match": true
+  },
+  {
+    "category_match": true,
+    "expected_category": "technical_issue",
+    "expected_urgency": "medium",
+    "predicted_category": "technical_issue",
+    "predicted_urgency": "medium",
+    "route": "human_review",
+    "ticket_id": "W45",
+    "urgency_match": true
+  },
+  {
+    "category_match": true,
+    "expected_category": "verification",
+    "expected_urgency": "medium",
+    "predicted_category": "verification",
+    "predicted_urgency": "medium",
+    "route": "auto_triage",
+    "ticket_id": "W46",
+    "urgency_match": true
+  },
+  {
+    "category_match": true,
+    "expected_category": "account_closure",
+    "expected_urgency": "medium",
+    "predicted_category": "account_closure",
+    "predicted_urgency": "medium",
+    "route": "human_review",
+    "ticket_id": "W47",
+    "urgency_match": true
+  },
+  {
+    "category_match": true,
+    "expected_category": "feature_request",
+    "expected_urgency": "low",
+    "predicted_category": "feature_request",
+    "predicted_urgency": "low",
+    "route": "auto_triage",
+    "ticket_id": "W48",
+    "urgency_match": true
+  },
+  {
+    "category_match": false,
+    "expected_category": "login_access",
+    "expected_urgency": "high",
+    "predicted_category": "billing",
+    "predicted_urgency": "medium",
+    "route": "human_review",
+    "ticket_id": "W49",
+    "urgency_match": false
+  },
+  {
+    "category_match": true,
+    "expected_category": "other",
+    "expected_urgency": "low",
+    "predicted_category": "other",
+    "predicted_urgency": "medium",
+    "route": "human_review",
+    "ticket_id": "W50",
+    "urgency_match": false
+  }
+]

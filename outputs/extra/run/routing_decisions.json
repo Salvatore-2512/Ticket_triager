@@ -1,0 +1,74 @@
+[
+  {
+    "confidence": 0.97,
+    "route": "auto_triage",
+    "routing_reason": "confidence 0.97 >= threshold 0.65",
+    "ticket_id": "X1"
+  },
+  {
+    "confidence": 0.95,
+    "route": "auto_triage",
+    "routing_reason": "confidence 0.95 >= threshold 0.65",
+    "ticket_id": "X2"
+  },
+  {
+    "confidence": 0.97,
+    "route": "auto_triage",
+    "routing_reason": "confidence 0.97 >= threshold 0.65",
+    "ticket_id": "X3"
+  },
+  {
+    "confidence": 0.95,
+    "route": "auto_triage",
+    "routing_reason": "confidence 0.95 >= threshold 0.65",
+    "ticket_id": "X4"
+  },
+  {
+    "confidence": 0.888,
+    "route": "auto_triage",
+    "routing_reason": "confidence 0.89 >= threshold 0.65",
+    "ticket_id": "X5"
+  },
+  {
+    "confidence": 0.706,
+    "route": "auto_triage",
+    "routing_reason": "confidence 0.71 >= threshold 0.65",
+    "ticket_id": "X6"
+  },
+  {
+    "confidence": 0.52,
+    "route": "human_review",
+    "routing_reason": "confidence 0.52 < threshold 0.65",
+    "ticket_id": "X7"
+  },
+  {
+    "confidence": 0.97,
+    "route": "auto_triage",
+    "routing_reason": "confidence 0.97 >= threshold 0.65",
+    "ticket_id": "X8"
+  },
+  {
+    "confidence": 0.95,
+    "route": "auto_triage",
+    "routing_reason": "confidence 0.95 >= threshold 0.65",
+    "ticket_id": "X9"
+  },
+  {
+    "confidence": 0.921,
+    "route": "auto_triage",
+    "routing_reason": "confidence 0.92 >= threshold 0.65",
+    "ticket_id": "X10"
+  },
+  {
+    "confidence": 0.722,
+    "route": "auto_triage",
+    "routing_reason": "confidence 0.72 >= threshold 0.65",
+    "ticket_id": "X11"
+  },
+  {
+    "confidence": 0.432,
+    "route": "human_review",
+    "routing_reason": "confidence 0.43 < threshold 0.65",
+    "ticket_id": "X12"
+  }
+]

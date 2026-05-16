@@ -1,0 +1,4 @@
+{
+  "prompt_hash": "9a9ea888f3d7e4d833d188c5bd538c5f77feaeb7818cd62149a5a19f1cbcfe00",
+  "raw_output": "{\"category\": \"feature_request\", \"urgency\": \"low\", \"confidence\": 0.78, \"reasoning_summary\": \"Predicted feature_request from evidence: please let, saved layouts. Category score margin was 3.7; urgency is low from please let. Confidence 0.780 reflects evidence strength and ambiguity.\", \"needs_human_review\": false}"
+}

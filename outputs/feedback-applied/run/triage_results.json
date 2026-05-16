@@ -1,0 +1,11 @@
+[
+  {
+    "confidence": 0.9,
+    "customer_reply": "Thanks for telling us you want to close your account permanently. Please confirm that request through the account closure flow or reply with any required confirmation details requested by support. The team will handle the request according to the account closure process.",
+    "internal_note": null,
+    "predicted_category": "account_closure",
+    "predicted_urgency": "medium",
+    "route": "auto_triage",
+    "ticket_id": "F1"
+  }
+]

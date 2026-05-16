@@ -1,0 +1,4 @@
+{
+  "prompt_hash": "61f6de4275e59b1d8bc6fab2c5b5cec116fbedd456ffdcf4d079f985d5e16a27",
+  "raw_output": "{\"category\": \"login_access\", \"urgency\": \"medium\", \"confidence\": 0.897, \"reasoning_summary\": \"Predicted login_access from evidence: reset link, reset, expired. Category score margin was 5.9; urgency is medium from no strong urgency escalation or deferral evidence. Confidence 0.897 reflects evidence strength and ambiguity.\", \"needs_human_review\": false}"
+}

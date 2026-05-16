@@ -1,0 +1,4 @@
+{
+  "prompt_hash": "18753c4138f0e9516fd1f7a821262cab8b738822859a797816a2309070f1f628",
+  "raw_output": "{\"category\": \"technical_issue\", \"urgency\": \"medium\", \"confidence\": 0.95, \"reasoning_summary\": \"Predicted technical_issue from evidence: crashes, crash, chart. Category score margin was 7.9; urgency is medium from no strong urgency escalation or deferral evidence. Confidence 0.950 reflects evidence strength and ambiguity.\", \"needs_human_review\": false}"
+}

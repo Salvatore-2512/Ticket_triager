@@ -1,0 +1,8 @@
+[
+  {
+    "confidence": 0.451,
+    "route": "human_review",
+    "routing_reason": "confidence 0.45 < threshold 0.65",
+    "ticket_id": "F1"
+  }
+]

@@ -1,0 +1,4 @@
+{
+  "prompt_hash": "79781f9b94f17d31be900642a473089e2885e214f9fb4c189fc249048e25542c",
+  "raw_output": "{\"category\": \"feature_request\", \"urgency\": \"low\", \"confidence\": 0.97, \"reasoning_summary\": \"Predicted feature_request from evidence: i wish, could, local time. Category score margin was 6.6; urgency is low from i wish, could. Confidence 0.970 reflects evidence strength and ambiguity.\", \"needs_human_review\": false}"
+}

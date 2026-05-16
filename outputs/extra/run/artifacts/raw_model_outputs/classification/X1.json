@@ -1,0 +1,4 @@
+{
+  "prompt_hash": "3785003a19ac105f82625de3ad753025af4a25c5c1c0521c859b4a9c24a8427d",
+  "raw_output": "{\"category\": \"billing\", \"urgency\": \"high\", \"confidence\": 0.97, \"reasoning_summary\": \"Predicted billing from evidence: deposit, payment, charged. Category score margin was 9.2; urgency is high from charged, payment. Confidence 0.970 reflects evidence strength and ambiguity.\", \"needs_human_review\": false}"
+}

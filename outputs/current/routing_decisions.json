@@ -1,0 +1,38 @@
+[
+  {
+    "confidence": 0.97,
+    "route": "auto_triage",
+    "routing_reason": "confidence 0.97 >= threshold 0.65",
+    "ticket_id": "T1"
+  },
+  {
+    "confidence": 0.97,
+    "route": "auto_triage",
+    "routing_reason": "confidence 0.97 >= threshold 0.65",
+    "ticket_id": "T2"
+  },
+  {
+    "confidence": 0.95,
+    "route": "auto_triage",
+    "routing_reason": "confidence 0.95 >= threshold 0.65",
+    "ticket_id": "T3"
+  },
+  {
+    "confidence": 0.95,
+    "route": "auto_triage",
+    "routing_reason": "confidence 0.95 >= threshold 0.65",
+    "ticket_id": "T4"
+  },
+  {
+    "confidence": 0.888,
+    "route": "auto_triage",
+    "routing_reason": "confidence 0.89 >= threshold 0.65",
+    "ticket_id": "T5"
+  },
+  {
+    "confidence": 0.956,
+    "route": "auto_triage",
+    "routing_reason": "confidence 0.96 >= threshold 0.65",
+    "ticket_id": "T6"
+  }
+]

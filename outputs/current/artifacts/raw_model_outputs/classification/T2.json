@@ -1,0 +1,4 @@
+{
+  "prompt_hash": "4ff7aadc80cd1c144f82dc38ddcbf443905087457c2d427f270a378cb4ae2ed8",
+  "raw_output": "{\"category\": \"billing\", \"urgency\": \"high\", \"confidence\": 0.97, \"reasoning_summary\": \"Predicted billing from evidence: withdrew, funds, bank account. Category score margin was 7.0; urgency is high from withdrew, funds. Confidence 0.970 reflects evidence strength and ambiguity.\", \"needs_human_review\": false}"
+}

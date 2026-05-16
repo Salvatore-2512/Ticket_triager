@@ -1,0 +1,4 @@
+{
+  "prompt_hash": "2f56a6daf453d37247dde6a38a1411f8ba7295392b6d3c2d88c26f4c6a2b5855",
+  "raw_output": "{\"category\": \"billing\", \"urgency\": \"high\", \"confidence\": 0.938, \"reasoning_summary\": \"Predicted billing from evidence: withdrawal, withdraw. Category score margin was 6.2; urgency is high from withdrawal, withdraw. Confidence 0.938 reflects evidence strength and ambiguity.\", \"needs_human_review\": false}"
+}

@@ -1,0 +1,4 @@
+{
+  "prompt_hash": "7e8fac776789b8163dfe24e7460bcfc0adab79785594eff95862c640490700b5",
+  "raw_output": "{\"category\": \"login_access\", \"urgency\": \"medium\", \"confidence\": 0.432, \"reasoning_summary\": \"Predicted login_access from evidence: expired. Category score margin was 1.2; urgency is medium from no strong urgency escalation or deferral evidence. Confidence 0.432 reflects evidence strength and ambiguity.\", \"needs_human_review\": true}"
+}

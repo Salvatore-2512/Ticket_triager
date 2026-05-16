@@ -1,0 +1,4 @@
+{
+  "prompt_hash": "736f9e2f42d6b2066e2d1dc8dcfca7d6bbc65fcab9367855ba8c7b28de6280f5",
+  "raw_output": "{\"category\": \"billing\", \"urgency\": \"medium\", \"confidence\": 0.56, \"reasoning_summary\": \"Predicted billing from evidence: transfer. Category score margin was 2.0; urgency is medium from no strong urgency escalation or deferral evidence. Confidence 0.560 reflects evidence strength and ambiguity.\", \"needs_human_review\": true}"
+}

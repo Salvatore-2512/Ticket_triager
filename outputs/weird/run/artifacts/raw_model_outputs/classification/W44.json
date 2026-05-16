@@ -1,0 +1,4 @@
+{
+  "prompt_hash": "667c7113332505e2b2982b89ba49f17080928493b1a0cd825f2f5f38c3d0f51c",
+  "raw_output": "{\"category\": \"billing\", \"urgency\": \"high\", \"confidence\": 0.673, \"reasoning_summary\": \"Predicted billing from evidence: money, pending. Category score margin was 2.4; urgency is high from money, pending. Confidence 0.673 reflects evidence strength and ambiguity.\", \"needs_human_review\": false}"
+}

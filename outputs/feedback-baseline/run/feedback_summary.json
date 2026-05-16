@@ -1,0 +1,14 @@
+{
+  "applied_feedback": [
+    {
+      "feedback_applied": false,
+      "feedback_reason": null,
+      "feedback_similarity": 0.0,
+      "feedback_source_ticket_id": null,
+      "ticket_id": "F1"
+    }
+  ],
+  "classification_adjustments": 0,
+  "feedback_file": null,
+  "feedback_records_loaded": 0
+}

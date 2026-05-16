@@ -1,0 +1,4 @@
+{
+  "prompt_hash": "d784a42c71b9df7e83060d5248f982532ad7cd3fa2e82493d5dc1afbb9bf42f5",
+  "raw_output": "{\"category\": \"login_access\", \"urgency\": \"high\", \"confidence\": 0.97, \"reasoning_summary\": \"Predicted login_access from evidence: cannot log in, log in, password. Category score margin was 14.2; urgency is high from cannot log in, locked. Confidence 0.970 reflects evidence strength and ambiguity.\", \"needs_human_review\": false}"
+}

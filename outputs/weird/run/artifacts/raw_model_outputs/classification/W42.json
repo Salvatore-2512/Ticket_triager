@@ -1,0 +1,4 @@
+{
+  "prompt_hash": "c45249167623598e2168fb8b5c2b4610176b803bbdd7d8a1c281c7e9ce9fcc86",
+  "raw_output": "{\"category\": \"technical_issue\", \"urgency\": \"low\", \"confidence\": 0.35, \"reasoning_summary\": \"Predicted technical_issue from evidence: chart. Category score margin was 0.1; urgency is low from keyboard shortcut. Confidence 0.350 reflects evidence strength and ambiguity.\", \"needs_human_review\": true}"
+}

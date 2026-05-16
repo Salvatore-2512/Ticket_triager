@@ -1,0 +1,1 @@
+{"model": "mock-triage-v2", "output_artifact": "outputs/feedback-baseline/run/artifacts/raw_model_outputs/classification/F1.json", "prompt_hash": "e24bf257f5511b95871aaf8b2b2a34fcdfefbfa00d53c36d473f26a5874e5d5f", "provider": "mock", "stage": "classification", "ticket_id": "F1", "timestamp": "2026-05-16T08:47:09.481836+00:00"}

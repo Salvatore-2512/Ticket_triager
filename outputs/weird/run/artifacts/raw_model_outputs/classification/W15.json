@@ -1,0 +1,4 @@
+{
+  "prompt_hash": "a177a3c71d678a03a320004903c9d7cc5f15878e8f587c298759fcd9c21db221",
+  "raw_output": "{\"category\": \"technical_issue\", \"urgency\": \"medium\", \"confidence\": 0.815, \"reasoning_summary\": \"Predicted technical_issue from evidence: stops responding, safari. Category score margin was 4.7; urgency is medium from no strong urgency escalation or deferral evidence. Confidence 0.815 reflects evidence strength and ambiguity.\", \"needs_human_review\": false}"
+}

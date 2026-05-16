@@ -1,0 +1,4 @@
+{
+  "prompt_hash": "5e61555c7bd717c2d606b1646c5266fcead232da82efa82e5fbe549dbbc915f3",
+  "raw_output": "{\"category\": \"account_closure\", \"urgency\": \"medium\", \"confidence\": 0.62, \"reasoning_summary\": \"Predicted account_closure from evidence: remove the account. Category score margin was 2.6; urgency is medium from no strong urgency escalation or deferral evidence. Confidence 0.620 reflects evidence strength and ambiguity.\", \"needs_human_review\": true}"
+}

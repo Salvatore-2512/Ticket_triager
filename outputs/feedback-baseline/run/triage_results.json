@@ -1,0 +1,11 @@
+[
+  {
+    "confidence": 0.451,
+    "customer_reply": null,
+    "internal_note": "Escalated to human review because confidence 0.45 < threshold 0.65.",
+    "predicted_category": "account_closure",
+    "predicted_urgency": "medium",
+    "route": "human_review",
+    "ticket_id": "F1"
+  }
+]

@@ -1,0 +1,4 @@
+{
+  "prompt_hash": "cc4c606fee8ed5417e973c732a3d846b38475ee7f21481da61c08226f83efe5e",
+  "raw_output": "{\"category\": \"feature_request\", \"urgency\": \"low\", \"confidence\": 0.858, \"reasoning_summary\": \"Predicted feature_request from evidence: tiny wish, remember my filters. Category score margin was 4.7; urgency is low from tiny wish. Confidence 0.858 reflects evidence strength and ambiguity.\", \"needs_human_review\": false}"
+}

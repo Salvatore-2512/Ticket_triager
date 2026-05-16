@@ -1,0 +1,1 @@
+{"ticket_id":"F1","customer_message":"I want the relationship with this account to end. No pause, no vacation mode, just finished.","correct_category":"account_closure","correct_urgency":"medium","user_response":"This is an account closure request even though it avoids the words close and delete.","note":"Use the user's intent to end account use as account_closure feedback."}

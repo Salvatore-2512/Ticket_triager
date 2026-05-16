@@ -1,0 +1,4 @@
+{
+  "prompt_hash": "2ac0c03fa44aa9a8b3d19ed5ccc4c93251d509b9e77cae0c43a0f404ba2e2656",
+  "raw_output": "{\"category\": \"technical_issue\", \"urgency\": \"medium\", \"confidence\": 0.95, \"reasoning_summary\": \"Predicted technical_issue from evidence: freezes, freeze, slow. Category score margin was 12.7; urgency is medium from no strong urgency escalation or deferral evidence. Confidence 0.950 reflects evidence strength and ambiguity.\", \"needs_human_review\": false}"
+}

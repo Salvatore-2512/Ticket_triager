@@ -1,0 +1,4 @@
+{
+  "prompt_hash": "cc0e141d7c71ad1f1dbb66dec88172714ac25b8bd7211149d2fc8636d30d8ffd",
+  "raw_output": "{\"category\": \"verification\", \"urgency\": \"medium\", \"confidence\": 0.82, \"reasoning_summary\": \"Predicted verification from evidence: identity, utility bill. Category score margin was 4.8; urgency is medium from no strong urgency escalation or deferral evidence. Confidence 0.820 reflects evidence strength and ambiguity.\", \"needs_human_review\": false}"
+}

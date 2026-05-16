@@ -1,0 +1,452 @@
+[
+  {
+    "confidence": 0.52,
+    "customer_reply": null,
+    "internal_note": "Escalated to human review because confidence 0.52 < threshold 0.65.",
+    "predicted_category": "other",
+    "predicted_urgency": "medium",
+    "route": "human_review",
+    "ticket_id": "W1"
+  },
+  {
+    "confidence": 0.47,
+    "customer_reply": null,
+    "internal_note": "Escalated to human review because confidence 0.47 < threshold 0.65.",
+    "predicted_category": "billing",
+    "predicted_urgency": "medium",
+    "route": "human_review",
+    "ticket_id": "W2"
+  },
+  {
+    "confidence": 0.501,
+    "customer_reply": null,
+    "internal_note": "Escalated to human review because confidence 0.50 < threshold 0.65.",
+    "predicted_category": "technical_issue",
+    "predicted_urgency": "medium",
+    "route": "human_review",
+    "ticket_id": "W3"
+  },
+  {
+    "confidence": 0.82,
+    "customer_reply": "Thanks for your question about account verification after an address change. Please follow the document guidance shown in your account and provide current address documentation if requested. A support specialist can review the submitted documents against the verification requirements.",
+    "internal_note": null,
+    "predicted_category": "verification",
+    "predicted_urgency": "medium",
+    "route": "auto_triage",
+    "ticket_id": "W4"
+  },
+  {
+    "confidence": 0.451,
+    "customer_reply": null,
+    "internal_note": "Escalated to human review because confidence 0.45 < threshold 0.65.",
+    "predicted_category": "account_closure",
+    "predicted_urgency": "medium",
+    "route": "human_review",
+    "ticket_id": "W5"
+  },
+  {
+    "confidence": 0.858,
+    "customer_reply": "Thanks for sharing your suggestion. Dark mode for the dashboard is useful feedback, and we can pass it to the product team for consideration. We cannot promise a release timeline, but your request has been noted.",
+    "internal_note": null,
+    "predicted_category": "feature_request",
+    "predicted_urgency": "low",
+    "route": "auto_triage",
+    "ticket_id": "W6"
+  },
+  {
+    "confidence": 0.461,
+    "customer_reply": null,
+    "internal_note": "Escalated to human review because confidence 0.46 < threshold 0.65.",
+    "predicted_category": "login_access",
+    "predicted_urgency": "medium",
+    "route": "human_review",
+    "ticket_id": "W7"
+  },
+  {
+    "confidence": 0.451,
+    "customer_reply": null,
+    "internal_note": "Escalated to human review because confidence 0.45 < threshold 0.65.",
+    "predicted_category": "billing",
+    "predicted_urgency": "medium",
+    "route": "human_review",
+    "ticket_id": "W8"
+  },
+  {
+    "confidence": 0.56,
+    "customer_reply": null,
+    "internal_note": "Escalated to human review because confidence 0.56 < threshold 0.65.",
+    "predicted_category": "technical_issue",
+    "predicted_urgency": "medium",
+    "route": "human_review",
+    "ticket_id": "W9"
+  },
+  {
+    "confidence": 0.54,
+    "customer_reply": null,
+    "internal_note": "Escalated to human review because confidence 0.54 < threshold 0.65.",
+    "predicted_category": "verification",
+    "predicted_urgency": "medium",
+    "route": "human_review",
+    "ticket_id": "W10"
+  },
+  {
+    "confidence": 0.834,
+    "customer_reply": "Thanks for letting us know you are still unable to log in after resetting your password. Please avoid repeated reset attempts for now and confirm the email address and error message in your reply. The support team can use those details to investigate the access issue.",
+    "internal_note": null,
+    "predicted_category": "login_access",
+    "predicted_urgency": "medium",
+    "route": "auto_triage",
+    "ticket_id": "W11"
+  },
+  {
+    "confidence": 0.589,
+    "customer_reply": null,
+    "internal_note": "Escalated to human review because confidence 0.59 < threshold 0.65.",
+    "predicted_category": "feature_request",
+    "predicted_urgency": "low",
+    "route": "human_review",
+    "ticket_id": "W12"
+  },
+  {
+    "confidence": 0.52,
+    "customer_reply": null,
+    "internal_note": "Escalated to human review because confidence 0.52 < threshold 0.65.",
+    "predicted_category": "other",
+    "predicted_urgency": "medium",
+    "route": "human_review",
+    "ticket_id": "W13"
+  },
+  {
+    "confidence": 0.57,
+    "customer_reply": null,
+    "internal_note": "Escalated to human review because confidence 0.57 < threshold 0.65.",
+    "predicted_category": "billing",
+    "predicted_urgency": "medium",
+    "route": "human_review",
+    "ticket_id": "W14"
+  },
+  {
+    "confidence": 0.815,
+    "customer_reply": "Thanks for reporting the mobile site slowdown and chart freezing. Please share your device, browser, and approximate time the issue happened if available. These details will help support review the technical problem more accurately.",
+    "internal_note": null,
+    "predicted_category": "technical_issue",
+    "predicted_urgency": "medium",
+    "route": "auto_triage",
+    "ticket_id": "W15"
+  },
+  {
+    "confidence": 0.82,
+    "customer_reply": "Thanks for your question about account verification after an address change. Please follow the document guidance shown in your account and provide current address documentation if requested. A support specialist can review the submitted documents against the verification requirements.",
+    "internal_note": null,
+    "predicted_category": "verification",
+    "predicted_urgency": "medium",
+    "route": "auto_triage",
+    "ticket_id": "W16"
+  },
+  {
+    "confidence": 0.81,
+    "customer_reply": "Thanks for telling us you want to close your account permanently. Please confirm that request through the account closure flow or reply with any required confirmation details requested by support. The team will handle the request according to the account closure process.",
+    "internal_note": null,
+    "predicted_category": "account_closure",
+    "predicted_urgency": "medium",
+    "route": "auto_triage",
+    "ticket_id": "W17"
+  },
+  {
+    "confidence": 0.589,
+    "customer_reply": null,
+    "internal_note": "Escalated to human review because confidence 0.59 < threshold 0.65.",
+    "predicted_category": "feature_request",
+    "predicted_urgency": "low",
+    "route": "human_review",
+    "ticket_id": "W18"
+  },
+  {
+    "confidence": 0.52,
+    "customer_reply": null,
+    "internal_note": "Escalated to human review because confidence 0.52 < threshold 0.65.",
+    "predicted_category": "other",
+    "predicted_urgency": "medium",
+    "route": "human_review",
+    "ticket_id": "W19"
+  },
+  {
+    "confidence": 0.56,
+    "customer_reply": null,
+    "internal_note": "Escalated to human review because confidence 0.56 < threshold 0.65.",
+    "predicted_category": "billing",
+    "predicted_urgency": "medium",
+    "route": "human_review",
+    "ticket_id": "W20"
+  },
+  {
+    "confidence": 0.81,
+    "customer_reply": "Thanks for reporting the mobile site slowdown and chart freezing. Please share your device, browser, and approximate time the issue happened if available. These details will help support review the technical problem more accurately.",
+    "internal_note": null,
+    "predicted_category": "technical_issue",
+    "predicted_urgency": "medium",
+    "route": "auto_triage",
+    "ticket_id": "W21"
+  },
+  {
+    "confidence": 0.639,
+    "customer_reply": null,
+    "internal_note": "Escalated to human review because confidence 0.64 < threshold 0.65.",
+    "predicted_category": "verification",
+    "predicted_urgency": "medium",
+    "route": "human_review",
+    "ticket_id": "W22"
+  },
+  {
+    "confidence": 0.844,
+    "customer_reply": "Thanks for telling us you want to close your account permanently. Please confirm that request through the account closure flow or reply with any required confirmation details requested by support. The team will handle the request according to the account closure process.",
+    "internal_note": null,
+    "predicted_category": "account_closure",
+    "predicted_urgency": "medium",
+    "route": "auto_triage",
+    "ticket_id": "W23"
+  },
+  {
+    "confidence": 0.517,
+    "customer_reply": null,
+    "internal_note": "Escalated to human review because confidence 0.52 < threshold 0.65.",
+    "predicted_category": "feature_request",
+    "predicted_urgency": "low",
+    "route": "human_review",
+    "ticket_id": "W24"
+  },
+  {
+    "confidence": 0.52,
+    "customer_reply": null,
+    "internal_note": "Escalated to human review because confidence 0.52 < threshold 0.65.",
+    "predicted_category": "other",
+    "predicted_urgency": "medium",
+    "route": "human_review",
+    "ticket_id": "W25"
+  },
+  {
+    "confidence": 0.52,
+    "customer_reply": null,
+    "internal_note": "Escalated to human review because confidence 0.52 < threshold 0.65.",
+    "predicted_category": "other",
+    "predicted_urgency": "medium",
+    "route": "human_review",
+    "ticket_id": "W26"
+  },
+  {
+    "confidence": 0.682,
+    "customer_reply": "Thanks for reporting the mobile site slowdown and chart freezing. Please share your device, browser, and approximate time the issue happened if available. These details will help support review the technical problem more accurately.",
+    "internal_note": null,
+    "predicted_category": "technical_issue",
+    "predicted_urgency": "medium",
+    "route": "auto_triage",
+    "ticket_id": "W27"
+  },
+  {
+    "confidence": 0.54,
+    "customer_reply": null,
+    "internal_note": "Escalated to human review because confidence 0.54 < threshold 0.65.",
+    "predicted_category": "verification",
+    "predicted_urgency": "medium",
+    "route": "human_review",
+    "ticket_id": "W28"
+  },
+  {
+    "confidence": 0.659,
+    "customer_reply": "Thanks for telling us you want to close your account permanently. Please confirm that request through the account closure flow or reply with any required confirmation details requested by support. The team will handle the request according to the account closure process.",
+    "internal_note": null,
+    "predicted_category": "account_closure",
+    "predicted_urgency": "medium",
+    "route": "auto_triage",
+    "ticket_id": "W29"
+  },
+  {
+    "confidence": 0.78,
+    "customer_reply": "Thanks for sharing your suggestion. Dark mode for the dashboard is useful feedback, and we can pass it to the product team for consideration. We cannot promise a release timeline, but your request has been noted.",
+    "internal_note": null,
+    "predicted_category": "feature_request",
+    "predicted_urgency": "low",
+    "route": "auto_triage",
+    "ticket_id": "W30"
+  },
+  {
+    "confidence": 0.659,
+    "customer_reply": "Thanks for letting us know you are still unable to log in after resetting your password. Please avoid repeated reset attempts for now and confirm the email address and error message in your reply. The support team can use those details to investigate the access issue.",
+    "internal_note": null,
+    "predicted_category": "login_access",
+    "predicted_urgency": "medium",
+    "route": "auto_triage",
+    "ticket_id": "W31"
+  },
+  {
+    "confidence": 0.938,
+    "customer_reply": "Thanks for contacting us about the funds not appearing in your bank account. Please share any withdrawal reference shown in your account so the support team can review the status without assuming details. We will use the information in your ticket to guide the next check.",
+    "internal_note": null,
+    "predicted_category": "billing",
+    "predicted_urgency": "high",
+    "route": "auto_triage",
+    "ticket_id": "W32"
+  },
+  {
+    "confidence": 0.432,
+    "customer_reply": null,
+    "internal_note": "Escalated to human review because confidence 0.43 < threshold 0.65.",
+    "predicted_category": "technical_issue",
+    "predicted_urgency": "medium",
+    "route": "human_review",
+    "ticket_id": "W33"
+  },
+  {
+    "confidence": 0.52,
+    "customer_reply": null,
+    "internal_note": "Escalated to human review because confidence 0.52 < threshold 0.65.",
+    "predicted_category": "other",
+    "predicted_urgency": "medium",
+    "route": "human_review",
+    "ticket_id": "W34"
+  },
+  {
+    "confidence": 0.639,
+    "customer_reply": null,
+    "internal_note": "Escalated to human review because confidence 0.64 < threshold 0.65.",
+    "predicted_category": "account_closure",
+    "predicted_urgency": "medium",
+    "route": "human_review",
+    "ticket_id": "W35"
+  },
+  {
+    "confidence": 0.78,
+    "customer_reply": "Thanks for sharing your suggestion. Dark mode for the dashboard is useful feedback, and we can pass it to the product team for consideration. We cannot promise a release timeline, but your request has been noted.",
+    "internal_note": null,
+    "predicted_category": "feature_request",
+    "predicted_urgency": "low",
+    "route": "auto_triage",
+    "ticket_id": "W36"
+  },
+  {
+    "confidence": 0.897,
+    "customer_reply": "Thanks for letting us know you are still unable to log in after resetting your password. Please avoid repeated reset attempts for now and confirm the email address and error message in your reply. The support team can use those details to investigate the access issue.",
+    "internal_note": null,
+    "predicted_category": "login_access",
+    "predicted_urgency": "medium",
+    "route": "auto_triage",
+    "ticket_id": "W37"
+  },
+  {
+    "confidence": 0.697,
+    "customer_reply": "Thanks for contacting us about the funds not appearing in your bank account. Please share any withdrawal reference shown in your account so the support team can review the status without assuming details. We will use the information in your ticket to guide the next check.",
+    "internal_note": null,
+    "predicted_category": "billing",
+    "predicted_urgency": "high",
+    "route": "auto_triage",
+    "ticket_id": "W38"
+  },
+  {
+    "confidence": 0.809,
+    "customer_reply": "Thanks for reporting the mobile site slowdown and chart freezing. Please share your device, browser, and approximate time the issue happened if available. These details will help support review the technical problem more accurately.",
+    "internal_note": null,
+    "predicted_category": "technical_issue",
+    "predicted_urgency": "medium",
+    "route": "auto_triage",
+    "ticket_id": "W39"
+  },
+  {
+    "confidence": 0.62,
+    "customer_reply": null,
+    "internal_note": "Escalated to human review because confidence 0.62 < threshold 0.65.",
+    "predicted_category": "verification",
+    "predicted_urgency": "medium",
+    "route": "human_review",
+    "ticket_id": "W40"
+  },
+  {
+    "confidence": 0.629,
+    "customer_reply": null,
+    "internal_note": "Escalated to human review because confidence 0.63 < threshold 0.65.",
+    "predicted_category": "account_closure",
+    "predicted_urgency": "medium",
+    "route": "human_review",
+    "ticket_id": "W41"
+  },
+  {
+    "confidence": 0.35,
+    "customer_reply": null,
+    "internal_note": "Escalated to human review because confidence 0.35 < threshold 0.65.",
+    "predicted_category": "technical_issue",
+    "predicted_urgency": "low",
+    "route": "human_review",
+    "ticket_id": "W42"
+  },
+  {
+    "confidence": 0.52,
+    "customer_reply": null,
+    "internal_note": "Escalated to human review because confidence 0.52 < threshold 0.65.",
+    "predicted_category": "other",
+    "predicted_urgency": "medium",
+    "route": "human_review",
+    "ticket_id": "W43"
+  },
+  {
+    "confidence": 0.673,
+    "customer_reply": "Thanks for contacting us about the funds not appearing in your bank account. Please share any withdrawal reference shown in your account so the support team can review the status without assuming details. We will use the information in your ticket to guide the next check.",
+    "internal_note": null,
+    "predicted_category": "billing",
+    "predicted_urgency": "high",
+    "route": "auto_triage",
+    "ticket_id": "W44"
+  },
+  {
+    "confidence": 0.501,
+    "customer_reply": null,
+    "internal_note": "Escalated to human review because confidence 0.50 < threshold 0.65.",
+    "predicted_category": "technical_issue",
+    "predicted_urgency": "medium",
+    "route": "human_review",
+    "ticket_id": "W45"
+  },
+  {
+    "confidence": 0.834,
+    "customer_reply": "Thanks for your question about account verification after an address change. Please follow the document guidance shown in your account and provide current address documentation if requested. A support specialist can review the submitted documents against the verification requirements.",
+    "internal_note": null,
+    "predicted_category": "verification",
+    "predicted_urgency": "medium",
+    "route": "auto_triage",
+    "ticket_id": "W46"
+  },
+  {
+    "confidence": 0.62,
+    "customer_reply": null,
+    "internal_note": "Escalated to human review because confidence 0.62 < threshold 0.65.",
+    "predicted_category": "account_closure",
+    "predicted_urgency": "medium",
+    "route": "human_review",
+    "ticket_id": "W47"
+  },
+  {
+    "confidence": 0.97,
+    "customer_reply": "Thanks for sharing your suggestion. Dark mode for the dashboard is useful feedback, and we can pass it to the product team for consideration. We cannot promise a release timeline, but your request has been noted.",
+    "internal_note": null,
+    "predicted_category": "feature_request",
+    "predicted_urgency": "low",
+    "route": "auto_triage",
+    "ticket_id": "W48"
+  },
+  {
+    "confidence": 0.52,
+    "customer_reply": null,
+    "internal_note": "Escalated to human review because confidence 0.52 < threshold 0.65.",
+    "predicted_category": "billing",
+    "predicted_urgency": "medium",
+    "route": "human_review",
+    "ticket_id": "W49"
+  },
+  {
+    "confidence": 0.52,
+    "customer_reply": null,
+    "internal_note": "Escalated to human review because confidence 0.52 < threshold 0.65.",
+    "predicted_category": "other",
+    "predicted_urgency": "medium",
+    "route": "human_review",
+    "ticket_id": "W50"
+  }
+]

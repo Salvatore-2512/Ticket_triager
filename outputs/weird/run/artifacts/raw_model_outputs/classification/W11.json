@@ -1,0 +1,4 @@
+{
+  "prompt_hash": "412f9357ffafe11e03e9e19a32ec1dbb66c6af8d3d7a5183efbdf0be5635e9c7",
+  "raw_output": "{\"category\": \"login_access\", \"urgency\": \"medium\", \"confidence\": 0.834, \"reasoning_summary\": \"Predicted login_access from evidence: password, reset. Category score margin was 5.1; urgency is medium from no strong urgency escalation or deferral evidence. Confidence 0.834 reflects evidence strength and ambiguity.\", \"needs_human_review\": false}"
+}

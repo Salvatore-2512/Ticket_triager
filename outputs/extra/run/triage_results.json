@@ -1,0 +1,110 @@
+[
+  {
+    "confidence": 0.97,
+    "customer_reply": "Thanks for contacting us about the funds not appearing in your bank account. Please share any withdrawal reference shown in your account so the support team can review the status without assuming details. We will use the information in your ticket to guide the next check.",
+    "internal_note": null,
+    "predicted_category": "billing",
+    "predicted_urgency": "high",
+    "route": "auto_triage",
+    "ticket_id": "X1"
+  },
+  {
+    "confidence": 0.95,
+    "customer_reply": "Thanks for your question about account verification after an address change. Please follow the document guidance shown in your account and provide current address documentation if requested. A support specialist can review the submitted documents against the verification requirements.",
+    "internal_note": null,
+    "predicted_category": "verification",
+    "predicted_urgency": "medium",
+    "route": "auto_triage",
+    "ticket_id": "X2"
+  },
+  {
+    "confidence": 0.97,
+    "customer_reply": "Thanks for letting us know you are still unable to log in after resetting your password. Please avoid repeated reset attempts for now and confirm the email address and error message in your reply. The support team can use those details to investigate the access issue.",
+    "internal_note": null,
+    "predicted_category": "login_access",
+    "predicted_urgency": "high",
+    "route": "auto_triage",
+    "ticket_id": "X3"
+  },
+  {
+    "confidence": 0.95,
+    "customer_reply": "Thanks for reporting the mobile site slowdown and chart freezing. Please share your device, browser, and approximate time the issue happened if available. These details will help support review the technical problem more accurately.",
+    "internal_note": null,
+    "predicted_category": "technical_issue",
+    "predicted_urgency": "medium",
+    "route": "auto_triage",
+    "ticket_id": "X4"
+  },
+  {
+    "confidence": 0.888,
+    "customer_reply": "Thanks for telling us you want to close your account permanently. Please confirm that request through the account closure flow or reply with any required confirmation details requested by support. The team will handle the request according to the account closure process.",
+    "internal_note": null,
+    "predicted_category": "account_closure",
+    "predicted_urgency": "medium",
+    "route": "auto_triage",
+    "ticket_id": "X5"
+  },
+  {
+    "confidence": 0.706,
+    "customer_reply": "Thanks for sharing your suggestion. Dark mode for the dashboard is useful feedback, and we can pass it to the product team for consideration. We cannot promise a release timeline, but your request has been noted.",
+    "internal_note": null,
+    "predicted_category": "feature_request",
+    "predicted_urgency": "low",
+    "route": "auto_triage",
+    "ticket_id": "X6"
+  },
+  {
+    "confidence": 0.52,
+    "customer_reply": null,
+    "internal_note": "Escalated to human review because confidence 0.52 < threshold 0.65.",
+    "predicted_category": "other",
+    "predicted_urgency": "medium",
+    "route": "human_review",
+    "ticket_id": "X7"
+  },
+  {
+    "confidence": 0.97,
+    "customer_reply": "Thanks for contacting us about the funds not appearing in your bank account. Please share any withdrawal reference shown in your account so the support team can review the status without assuming details. We will use the information in your ticket to guide the next check.",
+    "internal_note": null,
+    "predicted_category": "billing",
+    "predicted_urgency": "high",
+    "route": "auto_triage",
+    "ticket_id": "X8"
+  },
+  {
+    "confidence": 0.95,
+    "customer_reply": "Thanks for your question about account verification after an address change. Please follow the document guidance shown in your account and provide current address documentation if requested. A support specialist can review the submitted documents against the verification requirements.",
+    "internal_note": null,
+    "predicted_category": "verification",
+    "predicted_urgency": "medium",
+    "route": "auto_triage",
+    "ticket_id": "X9"
+  },
+  {
+    "confidence": 0.921,
+    "customer_reply": "Thanks for reporting the mobile site slowdown and chart freezing. Please share your device, browser, and approximate time the issue happened if available. These details will help support review the technical problem more accurately.",
+    "internal_note": null,
+    "predicted_category": "technical_issue",
+    "predicted_urgency": "medium",
+    "route": "auto_triage",
+    "ticket_id": "X10"
+  },
+  {
+    "confidence": 0.722,
+    "customer_reply": "Thanks for sharing your suggestion. Dark mode for the dashboard is useful feedback, and we can pass it to the product team for consideration. We cannot promise a release timeline, but your request has been noted.",
+    "internal_note": null,
+    "predicted_category": "feature_request",
+    "predicted_urgency": "low",
+    "route": "auto_triage",
+    "ticket_id": "X11"
+  },
+  {
+    "confidence": 0.432,
+    "customer_reply": null,
+    "internal_note": "Escalated to human review because confidence 0.43 < threshold 0.65.",
+    "predicted_category": "login_access",
+    "predicted_urgency": "medium",
+    "route": "human_review",
+    "ticket_id": "X12"
+  }
+]

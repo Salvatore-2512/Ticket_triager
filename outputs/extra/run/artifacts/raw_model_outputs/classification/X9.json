@@ -1,0 +1,4 @@
+{
+  "prompt_hash": "335fb48c334d1634f1aec94d6e761b72e41a5726cc857a908638f8d07f865f16",
+  "raw_output": "{\"category\": \"verification\", \"urgency\": \"medium\", \"confidence\": 0.95, \"reasoning_summary\": \"Predicted verification from evidence: proof of address, document, address. Category score margin was 7.7; urgency is medium from no strong urgency escalation or deferral evidence. Confidence 0.950 reflects evidence strength and ambiguity.\", \"needs_human_review\": false}"
+}

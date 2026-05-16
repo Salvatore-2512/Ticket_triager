@@ -1,0 +1,12 @@
+[
+  {
+    "category_match": true,
+    "expected_category": "account_closure",
+    "expected_urgency": "medium",
+    "predicted_category": "account_closure",
+    "predicted_urgency": "medium",
+    "route": "human_review",
+    "ticket_id": "F1",
+    "urgency_match": true
+  }
+]

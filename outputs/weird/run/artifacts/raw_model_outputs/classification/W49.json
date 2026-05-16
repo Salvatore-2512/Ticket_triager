@@ -1,0 +1,4 @@
+{
+  "prompt_hash": "eb633a0dd146c43105ed6b3d305a2ee5d3bfec5b1186b4ebab7180724f560caa",
+  "raw_output": "{\"category\": \"billing\", \"urgency\": \"medium\", \"confidence\": 0.52, \"reasoning_summary\": \"Predicted billing from evidence: balance. Category score margin was 1.1; urgency is medium from no strong urgency escalation or deferral evidence. Confidence 0.520 reflects evidence strength and ambiguity.\", \"needs_human_review\": true}"
+}

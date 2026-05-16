@@ -1,0 +1,302 @@
+[
+  {
+    "confidence": 0.52,
+    "route": "human_review",
+    "routing_reason": "confidence 0.52 < threshold 0.65",
+    "ticket_id": "W1"
+  },
+  {
+    "confidence": 0.47,
+    "route": "human_review",
+    "routing_reason": "confidence 0.47 < threshold 0.65",
+    "ticket_id": "W2"
+  },
+  {
+    "confidence": 0.501,
+    "route": "human_review",
+    "routing_reason": "confidence 0.50 < threshold 0.65",
+    "ticket_id": "W3"
+  },
+  {
+    "confidence": 0.82,
+    "route": "auto_triage",
+    "routing_reason": "confidence 0.82 >= threshold 0.65",
+    "ticket_id": "W4"
+  },
+  {
+    "confidence": 0.451,
+    "route": "human_review",
+    "routing_reason": "confidence 0.45 < threshold 0.65",
+    "ticket_id": "W5"
+  },
+  {
+    "confidence": 0.858,
+    "route": "auto_triage",
+    "routing_reason": "confidence 0.86 >= threshold 0.65",
+    "ticket_id": "W6"
+  },
+  {
+    "confidence": 0.461,
+    "route": "human_review",
+    "routing_reason": "confidence 0.46 < threshold 0.65",
+    "ticket_id": "W7"
+  },
+  {
+    "confidence": 0.451,
+    "route": "human_review",
+    "routing_reason": "confidence 0.45 < threshold 0.65",
+    "ticket_id": "W8"
+  },
+  {
+    "confidence": 0.56,
+    "route": "human_review",
+    "routing_reason": "confidence 0.56 < threshold 0.65",
+    "ticket_id": "W9"
+  },
+  {
+    "confidence": 0.54,
+    "route": "human_review",
+    "routing_reason": "confidence 0.54 < threshold 0.65",
+    "ticket_id": "W10"
+  },
+  {
+    "confidence": 0.834,
+    "route": "auto_triage",
+    "routing_reason": "confidence 0.83 >= threshold 0.65",
+    "ticket_id": "W11"
+  },
+  {
+    "confidence": 0.589,
+    "route": "human_review",
+    "routing_reason": "confidence 0.59 < threshold 0.65",
+    "ticket_id": "W12"
+  },
+  {
+    "confidence": 0.52,
+    "route": "human_review",
+    "routing_reason": "confidence 0.52 < threshold 0.65",
+    "ticket_id": "W13"
+  },
+  {
+    "confidence": 0.57,
+    "route": "human_review",
+    "routing_reason": "confidence 0.57 < threshold 0.65",
+    "ticket_id": "W14"
+  },
+  {
+    "confidence": 0.815,
+    "route": "auto_triage",
+    "routing_reason": "confidence 0.81 >= threshold 0.65",
+    "ticket_id": "W15"
+  },
+  {
+    "confidence": 0.82,
+    "route": "auto_triage",
+    "routing_reason": "confidence 0.82 >= threshold 0.65",
+    "ticket_id": "W16"
+  },
+  {
+    "confidence": 0.81,
+    "route": "auto_triage",
+    "routing_reason": "confidence 0.81 >= threshold 0.65",
+    "ticket_id": "W17"
+  },
+  {
+    "confidence": 0.589,
+    "route": "human_review",
+    "routing_reason": "confidence 0.59 < threshold 0.65",
+    "ticket_id": "W18"
+  },
+  {
+    "confidence": 0.52,
+    "route": "human_review",
+    "routing_reason": "confidence 0.52 < threshold 0.65",
+    "ticket_id": "W19"
+  },
+  {
+    "confidence": 0.56,
+    "route": "human_review",
+    "routing_reason": "confidence 0.56 < threshold 0.65",
+    "ticket_id": "W20"
+  },
+  {
+    "confidence": 0.81,
+    "route": "auto_triage",
+    "routing_reason": "confidence 0.81 >= threshold 0.65",
+    "ticket_id": "W21"
+  },
+  {
+    "confidence": 0.639,
+    "route": "human_review",
+    "routing_reason": "confidence 0.64 < threshold 0.65",
+    "ticket_id": "W22"
+  },
+  {
+    "confidence": 0.844,
+    "route": "auto_triage",
+    "routing_reason": "confidence 0.84 >= threshold 0.65",
+    "ticket_id": "W23"
+  },
+  {
+    "confidence": 0.517,
+    "route": "human_review",
+    "routing_reason": "confidence 0.52 < threshold 0.65",
+    "ticket_id": "W24"
+  },
+  {
+    "confidence": 0.52,
+    "route": "human_review",
+    "routing_reason": "confidence 0.52 < threshold 0.65",
+    "ticket_id": "W25"
+  },
+  {
+    "confidence": 0.52,
+    "route": "human_review",
+    "routing_reason": "confidence 0.52 < threshold 0.65",
+    "ticket_id": "W26"
+  },
+  {
+    "confidence": 0.682,
+    "route": "auto_triage",
+    "routing_reason": "confidence 0.68 >= threshold 0.65",
+    "ticket_id": "W27"
+  },
+  {
+    "confidence": 0.54,
+    "route": "human_review",
+    "routing_reason": "confidence 0.54 < threshold 0.65",
+    "ticket_id": "W28"
+  },
+  {
+    "confidence": 0.659,
+    "route": "auto_triage",
+    "routing_reason": "confidence 0.66 >= threshold 0.65",
+    "ticket_id": "W29"
+  },
+  {
+    "confidence": 0.78,
+    "route": "auto_triage",
+    "routing_reason": "confidence 0.78 >= threshold 0.65",
+    "ticket_id": "W30"
+  },
+  {
+    "confidence": 0.659,
+    "route": "auto_triage",
+    "routing_reason": "confidence 0.66 >= threshold 0.65",
+    "ticket_id": "W31"
+  },
+  {
+    "confidence": 0.938,
+    "route": "auto_triage",
+    "routing_reason": "confidence 0.94 >= threshold 0.65",
+    "ticket_id": "W32"
+  },
+  {
+    "confidence": 0.432,
+    "route": "human_review",
+    "routing_reason": "confidence 0.43 < threshold 0.65",
+    "ticket_id": "W33"
+  },
+  {
+    "confidence": 0.52,
+    "route": "human_review",
+    "routing_reason": "confidence 0.52 < threshold 0.65",
+    "ticket_id": "W34"
+  },
+  {
+    "confidence": 0.639,
+    "route": "human_review",
+    "routing_reason": "confidence 0.64 < threshold 0.65",
+    "ticket_id": "W35"
+  },
+  {
+    "confidence": 0.78,
+    "route": "auto_triage",
+    "routing_reason": "confidence 0.78 >= threshold 0.65",
+    "ticket_id": "W36"
+  },
+  {
+    "confidence": 0.897,
+    "route": "auto_triage",
+    "routing_reason": "confidence 0.90 >= threshold 0.65",
+    "ticket_id": "W37"
+  },
+  {
+    "confidence": 0.697,
+    "route": "auto_triage",
+    "routing_reason": "confidence 0.70 >= threshold 0.65",
+    "ticket_id": "W38"
+  },
+  {
+    "confidence": 0.809,
+    "route": "auto_triage",
+    "routing_reason": "confidence 0.81 >= threshold 0.65",
+    "ticket_id": "W39"
+  },
+  {
+    "confidence": 0.62,
+    "route": "human_review",
+    "routing_reason": "confidence 0.62 < threshold 0.65",
+    "ticket_id": "W40"
+  },
+  {
+    "confidence": 0.629,
+    "route": "human_review",
+    "routing_reason": "confidence 0.63 < threshold 0.65",
+    "ticket_id": "W41"
+  },
+  {
+    "confidence": 0.35,
+    "route": "human_review",
+    "routing_reason": "confidence 0.35 < threshold 0.65",
+    "ticket_id": "W42"
+  },
+  {
+    "confidence": 0.52,
+    "route": "human_review",
+    "routing_reason": "confidence 0.52 < threshold 0.65",
+    "ticket_id": "W43"
+  },
+  {
+    "confidence": 0.673,
+    "route": "auto_triage",
+    "routing_reason": "confidence 0.67 >= threshold 0.65",
+    "ticket_id": "W44"
+  },
+  {
+    "confidence": 0.501,
+    "route": "human_review",
+    "routing_reason": "confidence 0.50 < threshold 0.65",
+    "ticket_id": "W45"
+  },
+  {
+    "confidence": 0.834,
+    "route": "auto_triage",
+    "routing_reason": "confidence 0.83 >= threshold 0.65",
+    "ticket_id": "W46"
+  },
+  {
+    "confidence": 0.62,
+    "route": "human_review",
+    "routing_reason": "confidence 0.62 < threshold 0.65",
+    "ticket_id": "W47"
+  },
+  {
+    "confidence": 0.97,
+    "route": "auto_triage",
+    "routing_reason": "confidence 0.97 >= threshold 0.65",
+    "ticket_id": "W48"
+  },
+  {
+    "confidence": 0.52,
+    "route": "human_review",
+    "routing_reason": "confidence 0.52 < threshold 0.65",
+    "ticket_id": "W49"
+  },
+  {
+    "confidence": 0.52,
+    "route": "human_review",
+    "routing_reason": "confidence 0.52 < threshold 0.65",
+    "ticket_id": "W50"
+  }
+]

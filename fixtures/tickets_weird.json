@@ -1,0 +1,302 @@
+[
+  {
+    "ticket_id": "W1",
+    "customer_message": "The little door with my email on it keeps pretending I am a stranger. I changed the secret word twice and it still says no.",
+    "expected_category": "login_access",
+    "expected_urgency": "high"
+  },
+  {
+    "ticket_id": "W2",
+    "customer_message": "Money left the platform on Monday, my bank is acting innocent, and the app is giving me no useful clue.",
+    "expected_category": "billing",
+    "expected_urgency": "high"
+  },
+  {
+    "ticket_id": "W3",
+    "customer_message": "The graph does a statue impression after I rotate my phone. Everything else loads, but the chart just sits there.",
+    "expected_category": "technical_issue",
+    "expected_urgency": "medium"
+  },
+  {
+    "ticket_id": "W4",
+    "customer_message": "My passport is from one country, my address is now another, and your form seems unsure who I am supposed to prove I am.",
+    "expected_category": "verification",
+    "expected_urgency": "medium"
+  },
+  {
+    "ticket_id": "W5",
+    "customer_message": "I want the relationship with this account to end. No pause, no vacation mode, just finished.",
+    "expected_category": "account_closure",
+    "expected_urgency": "medium"
+  },
+  {
+    "ticket_id": "W6",
+    "customer_message": "Tiny wish: the reports page should remember my filters instead of making me rebuild them every morning.",
+    "expected_category": "feature_request",
+    "expected_urgency": "low"
+  },
+  {
+    "ticket_id": "W7",
+    "customer_message": "The blue button on the page after the code screen blinks and then forgets I exist.",
+    "expected_category": "login_access",
+    "expected_urgency": "high"
+  },
+  {
+    "ticket_id": "W8",
+    "customer_message": "Two identical numbers showed up on my card statement. I only meant to send one amount to you.",
+    "expected_category": "billing",
+    "expected_urgency": "high"
+  },
+  {
+    "ticket_id": "W9",
+    "customer_message": "Every time I open the trade history, the page coughs up a blank white panel until I refresh.",
+    "expected_category": "technical_issue",
+    "expected_urgency": "medium"
+  },
+  {
+    "ticket_id": "W10",
+    "customer_message": "I moved apartments and now the proof screen dislikes the address that every other company accepts.",
+    "expected_category": "verification",
+    "expected_urgency": "medium"
+  },
+  {
+    "ticket_id": "W11",
+    "customer_message": "Please make my profile disappear from active use. I am not asking for a password reset or a break.",
+    "expected_category": "account_closure",
+    "expected_urgency": "medium"
+  },
+  {
+    "ticket_id": "W12",
+    "customer_message": "Could the dashboard stop being bright enough to light a room at 2 a.m.?",
+    "expected_category": "feature_request",
+    "expected_urgency": "low"
+  },
+  {
+    "ticket_id": "W13",
+    "customer_message": "I know the email is right because I am reading your emails, but the front door still says I am wrong.",
+    "expected_category": "login_access",
+    "expected_urgency": "high"
+  },
+  {
+    "ticket_id": "W14",
+    "customer_message": "My balance went down, the outside account did not go up, and now I am stuck between two screens blaming each other.",
+    "expected_category": "billing",
+    "expected_urgency": "high"
+  },
+  {
+    "ticket_id": "W15",
+    "customer_message": "On Safari the candles stretch sideways like noodles and then the whole view stops responding.",
+    "expected_category": "technical_issue",
+    "expected_urgency": "medium"
+  },
+  {
+    "ticket_id": "W16",
+    "customer_message": "The name on my utility bill has a middle initial and your identity step treats it like a different person.",
+    "expected_category": "verification",
+    "expected_urgency": "medium"
+  },
+  {
+    "ticket_id": "W17",
+    "customer_message": "I am done here. Please do whatever official thing turns this account into a former account.",
+    "expected_category": "account_closure",
+    "expected_urgency": "medium"
+  },
+  {
+    "ticket_id": "W18",
+    "customer_message": "It would save me time if alerts could be muted for weekends without deleting them.",
+    "expected_category": "feature_request",
+    "expected_urgency": "low"
+  },
+  {
+    "ticket_id": "W19",
+    "customer_message": "The magic six digits arrive, I type them, and then I get sent back to the start like nothing happened.",
+    "expected_category": "login_access",
+    "expected_urgency": "high"
+  },
+  {
+    "ticket_id": "W20",
+    "customer_message": "A transfer says complete in one place and not even started in another. Which screen should I believe?",
+    "expected_category": "billing",
+    "expected_urgency": "high"
+  },
+  {
+    "ticket_id": "W21",
+    "customer_message": "The app gets seasick on my Android: scroll, freeze, jump, repeat.",
+    "expected_category": "technical_issue",
+    "expected_urgency": "medium"
+  },
+  {
+    "ticket_id": "W22",
+    "customer_message": "Your document checker keeps rejecting a perfectly readable PDF and will not explain what part is unreadable.",
+    "expected_category": "verification",
+    "expected_urgency": "medium"
+  },
+  {
+    "ticket_id": "W23",
+    "customer_message": "Please close this chapter. I have no open complaint, I just do not want the account anymore.",
+    "expected_category": "account_closure",
+    "expected_urgency": "medium"
+  },
+  {
+    "ticket_id": "W24",
+    "customer_message": "A download button for monthly statements would prevent my current copy-paste ritual.",
+    "expected_category": "feature_request",
+    "expected_urgency": "low"
+  },
+  {
+    "ticket_id": "W25",
+    "customer_message": "I can enter the lobby, but the moment I pick my account it throws me out again.",
+    "expected_category": "login_access",
+    "expected_urgency": "high"
+  },
+  {
+    "ticket_id": "W26",
+    "customer_message": "The receipt exists, the coins are gone, but the place they were supposed to land is empty.",
+    "expected_category": "billing",
+    "expected_urgency": "high"
+  },
+  {
+    "ticket_id": "W27",
+    "customer_message": "Your chart is fine until I change timeframes three times, then the numbers overlap and the menu stops opening.",
+    "expected_category": "technical_issue",
+    "expected_urgency": "medium"
+  },
+  {
+    "ticket_id": "W28",
+    "customer_message": "My residency card expires next month. Should I upload it now or wait for the new one before the checks continue?",
+    "expected_category": "verification",
+    "expected_urgency": "medium"
+  },
+  {
+    "ticket_id": "W29",
+    "customer_message": "I do not need troubleshooting. I need the account shut down and not reopened later by accident.",
+    "expected_category": "account_closure",
+    "expected_urgency": "medium"
+  },
+  {
+    "ticket_id": "W30",
+    "customer_message": "Please let saved layouts travel between laptop and phone. Rebuilding them twice is silly.",
+    "expected_category": "feature_request",
+    "expected_urgency": "low"
+  },
+  {
+    "ticket_id": "W31",
+    "customer_message": "The sign-in page likes my first attempt, hates the second screen, then emails me as if everything worked.",
+    "expected_category": "login_access",
+    "expected_urgency": "high"
+  },
+  {
+    "ticket_id": "W32",
+    "customer_message": "My withdrawal is neither here nor there. The status is green, but my account outside is still not.",
+    "expected_category": "billing",
+    "expected_urgency": "high"
+  },
+  {
+    "ticket_id": "W33",
+    "customer_message": "The portfolio page works in the morning and becomes a spinning circle museum after lunch.",
+    "expected_category": "technical_issue",
+    "expected_urgency": "medium"
+  },
+  {
+    "ticket_id": "W34",
+    "customer_message": "I changed my legal surname and now the profile check seems to be comparing me with old me.",
+    "expected_category": "verification",
+    "expected_urgency": "medium"
+  },
+  {
+    "ticket_id": "W35",
+    "customer_message": "I would like the final exit option, the one after which I should not receive platform emails except required ones.",
+    "expected_category": "account_closure",
+    "expected_urgency": "medium"
+  },
+  {
+    "ticket_id": "W36",
+    "customer_message": "Could watchlists have folders? My current list is one long drawer of unrelated symbols.",
+    "expected_category": "feature_request",
+    "expected_urgency": "low"
+  },
+  {
+    "ticket_id": "W37",
+    "customer_message": "The reset link behaves like a mayfly: born, clicked immediately, already expired.",
+    "expected_category": "login_access",
+    "expected_urgency": "high"
+  },
+  {
+    "ticket_id": "W38",
+    "customer_message": "I got a success message, then a failure email, for the same payout. That is not a comforting combination.",
+    "expected_category": "billing",
+    "expected_urgency": "high"
+  },
+  {
+    "ticket_id": "W39",
+    "customer_message": "Your mobile page forgets half the buttons when my browser font size is large.",
+    "expected_category": "technical_issue",
+    "expected_urgency": "medium"
+  },
+  {
+    "ticket_id": "W40",
+    "customer_message": "My national ID photo is accepted, then rejected, then accepted again if I crop it differently. Which version is valid?",
+    "expected_category": "verification",
+    "expected_urgency": "medium"
+  },
+  {
+    "ticket_id": "W41",
+    "customer_message": "I have emptied everything and want the account retired, not repaired.",
+    "expected_category": "account_closure",
+    "expected_urgency": "medium"
+  },
+  {
+    "ticket_id": "W42",
+    "customer_message": "A keyboard shortcut to jump between open charts would be very welcome.",
+    "expected_category": "feature_request",
+    "expected_urgency": "low"
+  },
+  {
+    "ticket_id": "W43",
+    "customer_message": "The system recognizes my device until I actually try to enter, then suddenly it wants to meet me again.",
+    "expected_category": "login_access",
+    "expected_urgency": "high"
+  },
+  {
+    "ticket_id": "W44",
+    "customer_message": "My money has been in pending long enough to pay rent in another timeline.",
+    "expected_category": "billing",
+    "expected_urgency": "high"
+  },
+  {
+    "ticket_id": "W45",
+    "customer_message": "The notification panel keeps opening behind the chart, which is impressive but not useful.",
+    "expected_category": "technical_issue",
+    "expected_urgency": "medium"
+  },
+  {
+    "ticket_id": "W46",
+    "customer_message": "The address proof asks for a recent date, but every acceptable document I have is quarterly.",
+    "expected_category": "verification",
+    "expected_urgency": "medium"
+  },
+  {
+    "ticket_id": "W47",
+    "customer_message": "Please remove the account from active existence. I am not asking for marketing preferences.",
+    "expected_category": "account_closure",
+    "expected_urgency": "medium"
+  },
+  {
+    "ticket_id": "W48",
+    "customer_message": "I wish the app could show local time next to server time before I place an order.",
+    "expected_category": "feature_request",
+    "expected_urgency": "low"
+  },
+  {
+    "ticket_id": "W49",
+    "customer_message": "I can see the account balance in emails, but the website insists the account is unavailable to me.",
+    "expected_category": "login_access",
+    "expected_urgency": "high"
+  },
+  {
+    "ticket_id": "W50",
+    "customer_message": "The account is not broken, I just want to know whether there is a glossary for all these terms.",
+    "expected_category": "other",
+    "expected_urgency": "low"
+  }
+]

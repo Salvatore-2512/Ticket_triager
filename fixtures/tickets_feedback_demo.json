@@ -1,0 +1,8 @@
+[
+  {
+    "ticket_id": "F1",
+    "customer_message": "I want the relationship with this account to end. No pause, no vacation mode, just finished.",
+    "expected_category": "account_closure",
+    "expected_urgency": "medium"
+  }
+]

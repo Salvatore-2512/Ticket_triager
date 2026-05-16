@@ -1,0 +1,74 @@
+[
+  {
+    "ticket_id": "X1",
+    "customer_message": "My card was charged twice for the same deposit. I only approved one payment, so please help me understand why there are two charges.",
+    "expected_category": "billing",
+    "expected_urgency": "high"
+  },
+  {
+    "ticket_id": "X2",
+    "customer_message": "I uploaded my identity document this morning. How long does verification usually take?",
+    "expected_category": "verification",
+    "expected_urgency": "medium"
+  },
+  {
+    "ticket_id": "X3",
+    "customer_message": "My account is locked and I cannot log in even after resetting my password.",
+    "expected_category": "login_access",
+    "expected_urgency": "high"
+  },
+  {
+    "ticket_id": "X4",
+    "customer_message": "The app crashes whenever I open the chart from my tablet. It started after the latest update.",
+    "expected_category": "technical_issue",
+    "expected_urgency": "medium"
+  },
+  {
+    "ticket_id": "X5",
+    "customer_message": "I want to close my account permanently and stop using the service.",
+    "expected_category": "account_closure",
+    "expected_urgency": "medium"
+  },
+  {
+    "ticket_id": "X6",
+    "customer_message": "Please add a feature that lets me export my transaction history as a CSV file.",
+    "expected_category": "feature_request",
+    "expected_urgency": "low"
+  },
+  {
+    "ticket_id": "X7",
+    "customer_message": "I am new to the platform and would like some general guidance on where to find learning materials.",
+    "expected_category": "other",
+    "expected_urgency": "medium"
+  },
+  {
+    "ticket_id": "X8",
+    "customer_message": "I deposited funds yesterday, but the balance still has not updated in my account.",
+    "expected_category": "billing",
+    "expected_urgency": "high"
+  },
+  {
+    "ticket_id": "X9",
+    "customer_message": "My proof of address document was rejected. Can I submit a utility statement instead?",
+    "expected_category": "verification",
+    "expected_urgency": "medium"
+  },
+  {
+    "ticket_id": "X10",
+    "customer_message": "The dashboard shows an error when I switch between charts, but refreshing the browser fixes it for a few minutes.",
+    "expected_category": "technical_issue",
+    "expected_urgency": "medium"
+  },
+  {
+    "ticket_id": "X11",
+    "customer_message": "It would be great if the reports page had filters for date ranges and account type.",
+    "expected_category": "feature_request",
+    "expected_urgency": "low"
+  },
+  {
+    "ticket_id": "X12",
+    "customer_message": "I received a message saying my email confirmation link expired. What should I do next?",
+    "expected_category": "other",
+    "expected_urgency": "medium"
+  }
+]

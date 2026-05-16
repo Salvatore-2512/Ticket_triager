@@ -1,0 +1,21 @@
+[
+  {
+    "category": "account_closure",
+    "confidence": 0.9,
+    "feedback_applied": true,
+    "feedback_reason": "confirmed prediction with feedback from F1",
+    "feedback_similarity": 1.0,
+    "feedback_source_ticket_id": "F1",
+    "model_category_before_feedback": "account_closure",
+    "model_confidence_before_feedback": 0.451,
+    "model_urgency_before_feedback": "medium",
+    "needs_human_review": false,
+    "parse_error": null,
+    "parse_method": "json.loads",
+    "raw_output": "{\"category\": \"account_closure\", \"urgency\": \"medium\", \"confidence\": 0.451, \"reasoning_summary\": \"Predicted account_closure from evidence: finished. Category score margin was 1.4; urgency is medium from no strong urgency escalation or deferral evidence. Confidence 0.451 reflects evidence strength and ambiguity.\", \"needs_human_review\": true}",
+    "reasoning_summary": "Predicted account_closure from evidence: finished. Category score margin was 1.4; urgency is medium from no strong urgency escalation or deferral evidence. Confidence 0.451 reflects evidence strength and ambiguity. Feedback memory confirmed the label.",
+    "ticket_id": "F1",
+    "urgency": "medium",
+    "valid": true
+  }
+]

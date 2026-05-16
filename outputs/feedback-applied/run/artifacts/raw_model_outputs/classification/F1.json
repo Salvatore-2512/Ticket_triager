@@ -1,0 +1,4 @@
+{
+  "prompt_hash": "5d0eedb42c8e7de4e8da371a924511d6b22c4dd4e92bab42daf184a78fb31028",
+  "raw_output": "{\"category\": \"account_closure\", \"urgency\": \"medium\", \"confidence\": 0.451, \"reasoning_summary\": \"Predicted account_closure from evidence: finished. Category score margin was 1.4; urgency is medium from no strong urgency escalation or deferral evidence. Confidence 0.451 reflects evidence strength and ambiguity.\", \"needs_human_review\": true}"
+}

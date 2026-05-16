@@ -1,0 +1,18 @@
+[
+  {
+    "category": "account_closure",
+    "confidence": 0.451,
+    "feedback_applied": false,
+    "feedback_reason": null,
+    "feedback_similarity": 0.0,
+    "feedback_source_ticket_id": null,
+    "needs_human_review": true,
+    "parse_error": null,
+    "parse_method": "json.loads",
+    "raw_output": "{\"category\": \"account_closure\", \"urgency\": \"medium\", \"confidence\": 0.451, \"reasoning_summary\": \"Predicted account_closure from evidence: finished. Category score margin was 1.4; urgency is medium from no strong urgency escalation or deferral evidence. Confidence 0.451 reflects evidence strength and ambiguity.\", \"needs_human_review\": true}",
+    "reasoning_summary": "Predicted account_closure from evidence: finished. Category score margin was 1.4; urgency is medium from no strong urgency escalation or deferral evidence. Confidence 0.451 reflects evidence strength and ambiguity.",
+    "ticket_id": "F1",
+    "urgency": "medium",
+    "valid": true
+  }
+]

@@ -1,0 +1,8 @@
+{
+  "account_closure -> login_access": 1,
+  "billing -> other": 1,
+  "feature_request -> technical_issue": 1,
+  "login_access -> billing": 1,
+  "login_access -> other": 5,
+  "verification -> other": 1
+}

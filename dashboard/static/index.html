@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Ticket Triage Console</title>
+    <link rel="stylesheet" href="/styles.css">
+  </head>
+  <body>
+    <main class="app-shell">
+      <header class="topbar">
+        <div>
+          <h1>Ticket Triage Console</h1>
+          <p id="run-status" class="status-text">Loading artifacts</p>
+        </div>
+        <div class="topbar-actions">
+          <button id="run-button" type="button">Run Pipeline</button>
+          <button id="validate-button" type="button" class="secondary">Validate</button>
+        </div>
+      </header>
+
+      <section class="config-strip" aria-label="Pipeline configuration">
+        <label>
+          <span>Tickets</span>
+          <input id="tickets-input" type="text" autocomplete="off">
+        </label>
+        <label>
+          <span>Schema</span>
+          <input id="schema-input" type="text" autocomplete="off">
+        </label>
+        <label>
+          <span>Output</span>
+          <input id="out-input" type="text" autocomplete="off">
+        </label>
+        <label>
+          <span>Feedback</span>
+          <input id="feedback-input" type="text" autocomplete="off">
+        </label>
+        <label class="threshold-field">
+          <span>Threshold</span>
+          <input id="threshold-input" type="number" min="0" max="1" step="0.01">
+        </label>
+      </section>
+
+      <section class="metrics" aria-label="Evaluation metrics">
+        <article>
+          <span>Total</span>
+          <strong id="metric-total">0</strong>
+        </article>
+        <article>
+          <span>Category</span>
+          <strong id="metric-category">N/A</strong>
+        </article>
+        <article>
+          <span>Urgency</span>
+          <strong id="metric-urgency">N/A</strong>
+        </article>
+        <article>
+          <span>Human Review</span>
+          <strong id="metric-review">0</strong>
+        </article>
+        <article>
+          <span>Failures</span>
+          <strong id="metric-failures">0</strong>
+        </article>
+        <article>
+          <span>Feedback</span>
+          <strong id="metric-feedback">0</strong>
+        </article>
+      </section>
+
+      <section class="workspace">
+        <aside class="ticket-pane">
+          <div class="pane-toolbar">
+            <input id="search-input" type="search" placeholder="Search tickets" autocomplete="off">
+            <select id="route-filter" aria-label="Route filter">
+              <option value="">All routes</option>
+              <option value="auto_triage">Auto triage</option>
+              <option value="human_review">Human review</option>
+            </select>
+            <select id="category-filter" aria-label="Category filter">
+              <option value="">All categories</option>
+            </select>
+          </div>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Ticket</th>
+                  <th>Route</th>
+                  <th>Category</th>
+                  <th>Urgency</th>
+                  <th>Conf.</th>
+                </tr>
+              </thead>
+              <tbody id="ticket-rows"></tbody>
+            </table>
+          </div>
+        </aside>
+
+        <section class="detail-pane">
+          <div id="empty-detail" class="empty-state">No ticket selected</div>
+          <div id="ticket-detail" class="hidden">
+            <div class="detail-header">
+              <div>
+                <h2 id="detail-title">Ticket</h2>
+                <div id="detail-badges" class="badge-row"></div>
+              </div>
+              <button id="copy-reply-button" type="button" class="secondary">Copy Reply</button>
+            </div>
+
+            <div class="detail-grid">
+              <section>
+                <h3>Customer Message</h3>
+                <p id="detail-message" class="message-text"></p>
+                <dl class="compact-list">
+                  <div><dt>Characters</dt><dd id="detail-char-count">0</dd></div>
+                  <div><dt>Words</dt><dd id="detail-word-count">0</dd></div>
+                </dl>
+              </section>
+
+              <section>
+                <h3>Prediction</h3>
+                <dl class="compact-list">
+                  <div><dt>Category</dt><dd id="detail-category">N/A</dd></div>
+                  <div><dt>Urgency</dt><dd id="detail-urgency">N/A</dd></div>
+                  <div><dt>Expected</dt><dd id="detail-expected">N/A</dd></div>
+                  <div><dt>Route</dt><dd id="detail-route">N/A</dd></div>
+                  <div><dt>Reason</dt><dd id="detail-route-reason">N/A</dd></div>
+                </dl>
+              </section>
+            </div>
+
+            <section>
+              <h3>Reply Or Internal Note</h3>
+              <p id="detail-response" class="response-box"></p>
+            </section>
+
+            <section class="feedback-panel">
+              <h3>Feedback</h3>
+              <form id="feedback-form">
+                <select id="correct-category" aria-label="Correct category"></select>
+                <select id="correct-urgency" aria-label="Correct urgency"></select>
+                <textarea id="feedback-note" rows="3" placeholder="Reviewer note"></textarea>
+                <button id="save-feedback-button" type="submit">Save Feedback</button>
+              </form>
+            </section>
+
+            <section class="raw-grid">
+              <div>
+                <h3>Classification Output</h3>
+                <pre id="raw-classification"></pre>
+              </div>
+              <div>
+                <h3>Reply Output</h3>
+                <pre id="raw-reply"></pre>
+              </div>
+            </section>
+          </div>
+        </section>
+      </section>
+
+      <section class="calls-panel">
+        <h2>LLM Calls</h2>
+        <div id="llm-calls" class="call-list"></div>
+      </section>
+    </main>
+    <script src="/app.js"></script>
+  </body>
+</html>

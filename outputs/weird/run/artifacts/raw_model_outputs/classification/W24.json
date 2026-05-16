@@ -1,0 +1,4 @@
+{
+  "prompt_hash": "cf0df5fe4156b8850580f6b1f8c54a014096a2b01343bad8812350961f81065d",
+  "raw_output": "{\"category\": \"feature_request\", \"urgency\": \"low\", \"confidence\": 0.517, \"reasoning_summary\": \"Predicted feature_request from evidence: download button. Category score margin was 1.8; urgency is low from download button. Confidence 0.517 reflects evidence strength and ambiguity.\", \"needs_human_review\": true}"
+}

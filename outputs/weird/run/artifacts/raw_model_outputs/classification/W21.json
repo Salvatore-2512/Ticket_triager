@@ -1,0 +1,4 @@
+{
+  "prompt_hash": "57aaff494cf8132ee19613d9426784bc8f13361fffbc9352a8fd435c2db0df43",
+  "raw_output": "{\"category\": \"technical_issue\", \"urgency\": \"medium\", \"confidence\": 0.81, \"reasoning_summary\": \"Predicted technical_issue from evidence: freeze, android. Category score margin was 4.6; urgency is medium from no strong urgency escalation or deferral evidence. Confidence 0.810 reflects evidence strength and ambiguity.\", \"needs_human_review\": false}"
+}

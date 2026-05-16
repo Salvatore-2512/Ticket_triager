@@ -1,0 +1,4 @@
+{
+  "prompt_hash": "1e7ecd068ab8608ca37556a1ac9c3217214175664baed3fbcc5ba5d6c1567614",
+  "raw_output": "{\"category\": \"login_access\", \"urgency\": \"medium\", \"confidence\": 0.461, \"reasoning_summary\": \"Predicted login_access from evidence: code. Category score margin was 1.5; urgency is medium from no strong urgency escalation or deferral evidence. Confidence 0.461 reflects evidence strength and ambiguity.\", \"needs_human_review\": true}"
+}

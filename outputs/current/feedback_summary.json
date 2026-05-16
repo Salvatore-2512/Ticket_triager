@@ -1,0 +1,49 @@
+{
+  "applied_feedback": [
+    {
+      "feedback_applied": false,
+      "feedback_reason": null,
+      "feedback_similarity": 0.0,
+      "feedback_source_ticket_id": null,
+      "ticket_id": "T1"
+    },
+    {
+      "feedback_applied": false,
+      "feedback_reason": null,
+      "feedback_similarity": 0.0,
+      "feedback_source_ticket_id": null,
+      "ticket_id": "T2"
+    },
+    {
+      "feedback_applied": false,
+      "feedback_reason": null,
+      "feedback_similarity": 0.0,
+      "feedback_source_ticket_id": null,
+      "ticket_id": "T3"
+    },
+    {
+      "feedback_applied": false,
+      "feedback_reason": null,
+      "feedback_similarity": 0.0,
+      "feedback_source_ticket_id": null,
+      "ticket_id": "T4"
+    },
+    {
+      "feedback_applied": false,
+      "feedback_reason": null,
+      "feedback_similarity": 0.0,
+      "feedback_source_ticket_id": null,
+      "ticket_id": "T5"
+    },
+    {
+      "feedback_applied": false,
+      "feedback_reason": null,
+      "feedback_similarity": 0.0,
+      "feedback_source_ticket_id": null,
+      "ticket_id": "T6"
+    }
+  ],
+  "classification_adjustments": 0,
+  "feedback_file": null,
+  "feedback_records_loaded": 0
+}

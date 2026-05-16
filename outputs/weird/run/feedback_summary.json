@@ -1,0 +1,357 @@
+{
+  "applied_feedback": [
+    {
+      "feedback_applied": false,
+      "feedback_reason": null,
+      "feedback_similarity": 0.0,
+      "feedback_source_ticket_id": null,
+      "ticket_id": "W1"
+    },
+    {
+      "feedback_applied": false,
+      "feedback_reason": null,
+      "feedback_similarity": 0.0,
+      "feedback_source_ticket_id": null,
+      "ticket_id": "W2"
+    },
+    {
+      "feedback_applied": false,
+      "feedback_reason": null,
+      "feedback_similarity": 0.0,
+      "feedback_source_ticket_id": null,
+      "ticket_id": "W3"
+    },
+    {
+      "feedback_applied": false,
+      "feedback_reason": null,
+      "feedback_similarity": 0.0,
+      "feedback_source_ticket_id": null,
+      "ticket_id": "W4"
+    },
+    {
+      "feedback_applied": false,
+      "feedback_reason": null,
+      "feedback_similarity": 0.0,
+      "feedback_source_ticket_id": null,
+      "ticket_id": "W5"
+    },
+    {
+      "feedback_applied": false,
+      "feedback_reason": null,
+      "feedback_similarity": 0.0,
+      "feedback_source_ticket_id": null,
+      "ticket_id": "W6"
+    },
+    {
+      "feedback_applied": false,
+      "feedback_reason": null,
+      "feedback_similarity": 0.0,
+      "feedback_source_ticket_id": null,
+      "ticket_id": "W7"
+    },
+    {
+      "feedback_applied": false,
+      "feedback_reason": null,
+      "feedback_similarity": 0.0,
+      "feedback_source_ticket_id": null,
+      "ticket_id": "W8"
+    },
+    {
+      "feedback_applied": false,
+      "feedback_reason": null,
+      "feedback_similarity": 0.0,
+      "feedback_source_ticket_id": null,
+      "ticket_id": "W9"
+    },
+    {
+      "feedback_applied": false,
+      "feedback_reason": null,
+      "feedback_similarity": 0.0,
+      "feedback_source_ticket_id": null,
+      "ticket_id": "W10"
+    },
+    {
+      "feedback_applied": false,
+      "feedback_reason": null,
+      "feedback_similarity": 0.0,
+      "feedback_source_ticket_id": null,
+      "ticket_id": "W11"
+    },
+    {
+      "feedback_applied": false,
+      "feedback_reason": null,
+      "feedback_similarity": 0.0,
+      "feedback_source_ticket_id": null,
+      "ticket_id": "W12"
+    },
+    {
+      "feedback_applied": false,
+      "feedback_reason": null,
+      "feedback_similarity": 0.0,
+      "feedback_source_ticket_id": null,
+      "ticket_id": "W13"
+    },
+    {
+      "feedback_applied": false,
+      "feedback_reason": null,
+      "feedback_similarity": 0.0,
+      "feedback_source_ticket_id": null,
+      "ticket_id": "W14"
+    },
+    {
+      "feedback_applied": false,
+      "feedback_reason": null,
+      "feedback_similarity": 0.0,
+      "feedback_source_ticket_id": null,
+      "ticket_id": "W15"
+    },
+    {
+      "feedback_applied": false,
+      "feedback_reason": null,
+      "feedback_similarity": 0.0,
+      "feedback_source_ticket_id": null,
+      "ticket_id": "W16"
+    },
+    {
+      "feedback_applied": false,
+      "feedback_reason": null,
+      "feedback_similarity": 0.0,
+      "feedback_source_ticket_id": null,
+      "ticket_id": "W17"
+    },
+    {
+      "feedback_applied": false,
+      "feedback_reason": null,
+      "feedback_similarity": 0.0,
+      "feedback_source_ticket_id": null,
+      "ticket_id": "W18"
+    },
+    {
+      "feedback_applied": false,
+      "feedback_reason": null,
+      "feedback_similarity": 0.0,
+      "feedback_source_ticket_id": null,
+      "ticket_id": "W19"
+    },
+    {
+      "feedback_applied": false,
+      "feedback_reason": null,
+      "feedback_similarity": 0.0,
+      "feedback_source_ticket_id": null,
+      "ticket_id": "W20"
+    },
+    {
+      "feedback_applied": false,
+      "feedback_reason": null,
+      "feedback_similarity": 0.0,
+      "feedback_source_ticket_id": null,
+      "ticket_id": "W21"
+    },
+    {
+      "feedback_applied": false,
+      "feedback_reason": null,
+      "feedback_similarity": 0.0,
+      "feedback_source_ticket_id": null,
+      "ticket_id": "W22"
+    },
+    {
+      "feedback_applied": false,
+      "feedback_reason": null,
+      "feedback_similarity": 0.0,
+      "feedback_source_ticket_id": null,
+      "ticket_id": "W23"
+    },
+    {
+      "feedback_applied": false,
+      "feedback_reason": null,
+      "feedback_similarity": 0.0,
+      "feedback_source_ticket_id": null,
+      "ticket_id": "W24"
+    },
+    {
+      "feedback_applied": false,
+      "feedback_reason": null,
+      "feedback_similarity": 0.0,
+      "feedback_source_ticket_id": null,
+      "ticket_id": "W25"
+    },
+    {
+      "feedback_applied": false,
+      "feedback_reason": null,
+      "feedback_similarity": 0.0,
+      "feedback_source_ticket_id": null,
+      "ticket_id": "W26"
+    },
+    {
+      "feedback_applied": false,
+      "feedback_reason": null,
+      "feedback_similarity": 0.0,
+      "feedback_source_ticket_id": null,
+      "ticket_id": "W27"
+    },
+    {
+      "feedback_applied": false,
+      "feedback_reason": null,
+      "feedback_similarity": 0.0,
+      "feedback_source_ticket_id": null,
+      "ticket_id": "W28"
+    },
+    {
+      "feedback_applied": false,
+      "feedback_reason": null,
+      "feedback_similarity": 0.0,
+      "feedback_source_ticket_id": null,
+      "ticket_id": "W29"
+    },
+    {
+      "feedback_applied": false,
+      "feedback_reason": null,
+      "feedback_similarity": 0.0,
+      "feedback_source_ticket_id": null,
+      "ticket_id": "W30"
+    },
+    {
+      "feedback_applied": false,
+      "feedback_reason": null,
+      "feedback_similarity": 0.0,
+      "feedback_source_ticket_id": null,
+      "ticket_id": "W31"
+    },
+    {
+      "feedback_applied": false,
+      "feedback_reason": null,
+      "feedback_similarity": 0.0,
+      "feedback_source_ticket_id": null,
+      "ticket_id": "W32"
+    },
+    {
+      "feedback_applied": false,
+      "feedback_reason": null,
+      "feedback_similarity": 0.0,
+      "feedback_source_ticket_id": null,
+      "ticket_id": "W33"
+    },
+    {
+      "feedback_applied": false,
+      "feedback_reason": null,
+      "feedback_similarity": 0.0,
+      "feedback_source_ticket_id": null,
+      "ticket_id": "W34"
+    },
+    {
+      "feedback_applied": false,
+      "feedback_reason": null,
+      "feedback_similarity": 0.0,
+      "feedback_source_ticket_id": null,
+      "ticket_id": "W35"
+    },
+    {
+      "feedback_applied": false,
+      "feedback_reason": null,
+      "feedback_similarity": 0.0,
+      "feedback_source_ticket_id": null,
+      "ticket_id": "W36"
+    },
+    {
+      "feedback_applied": false,
+      "feedback_reason": null,
+      "feedback_similarity": 0.0,
+      "feedback_source_ticket_id": null,
+      "ticket_id": "W37"
+    },
+    {
+      "feedback_applied": false,
+      "feedback_reason": null,
+      "feedback_similarity": 0.0,
+      "feedback_source_ticket_id": null,
+      "ticket_id": "W38"
+    },
+    {
+      "feedback_applied": false,
+      "feedback_reason": null,
+      "feedback_similarity": 0.0,
+      "feedback_source_ticket_id": null,
+      "ticket_id": "W39"
+    },
+    {
+      "feedback_applied": false,
+      "feedback_reason": null,
+      "feedback_similarity": 0.0,
+      "feedback_source_ticket_id": null,
+      "ticket_id": "W40"
+    },
+    {
+      "feedback_applied": false,
+      "feedback_reason": null,
+      "feedback_similarity": 0.0,
+      "feedback_source_ticket_id": null,
+      "ticket_id": "W41"
+    },
+    {
+      "feedback_applied": false,
+      "feedback_reason": null,
+      "feedback_similarity": 0.0,
+      "feedback_source_ticket_id": null,
+      "ticket_id": "W42"
+    },
+    {
+      "feedback_applied": false,
+      "feedback_reason": null,
+      "feedback_similarity": 0.0,
+      "feedback_source_ticket_id": null,
+      "ticket_id": "W43"
+    },
+    {
+      "feedback_applied": false,
+      "feedback_reason": null,
+      "feedback_similarity": 0.0,
+      "feedback_source_ticket_id": null,
+      "ticket_id": "W44"
+    },
+    {
+      "feedback_applied": false,
+      "feedback_reason": null,
+      "feedback_similarity": 0.0,
+      "feedback_source_ticket_id": null,
+      "ticket_id": "W45"
+    },
+    {
+      "feedback_applied": false,
+      "feedback_reason": null,
+      "feedback_similarity": 0.0,
+      "feedback_source_ticket_id": null,
+      "ticket_id": "W46"
+    },
+    {
+      "feedback_applied": false,
+      "feedback_reason": null,
+      "feedback_similarity": 0.0,
+      "feedback_source_ticket_id": null,
+      "ticket_id": "W47"
+    },
+    {
+      "feedback_applied": false,
+      "feedback_reason": null,
+      "feedback_similarity": 0.0,
+      "feedback_source_ticket_id": null,
+      "ticket_id": "W48"
+    },
+    {
+      "feedback_applied": false,
+      "feedback_reason": null,
+      "feedback_similarity": 0.0,
+      "feedback_source_ticket_id": null,
+      "ticket_id": "W49"
+    },
+    {
+      "feedback_applied": false,
+      "feedback_reason": null,
+      "feedback_similarity": 0.0,
+      "feedback_source_ticket_id": null,
+      "ticket_id": "W50"
+    }
+  ],
+  "classification_adjustments": 0,
+  "feedback_file": null,
+  "feedback_records_loaded": 0
+}
